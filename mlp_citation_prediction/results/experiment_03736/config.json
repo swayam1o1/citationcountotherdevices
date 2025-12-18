@@ -1,0 +1,19 @@
+{
+  "split_ratio": "70%/30%",
+  "train_ratio": 0.7,
+  "test_ratio": 0.3,
+  "max_epochs": 50,
+  "batch_size": 64,
+  "learning_rate": 0.0005,
+  "optimizer": "sgd",
+  "activation": "tanh",
+  "hidden_dims": [
+    128,
+    64,
+    32
+  ],
+  "dropout": 0.2,
+  "batch_norm": true,
+  "early_stopping_patience": 10,
+  "val_split": 0.2
+}

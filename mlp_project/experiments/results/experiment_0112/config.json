@@ -1,0 +1,19 @@
+{
+  "temporal_years": [
+    "2020",
+    "2021"
+  ],
+  "train_ratio": 0.7,
+  "test_ratio": 0.3,
+  "hidden_layers": [
+    256,
+    128,
+    64,
+    32
+  ],
+  "epochs": 100,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "activation": "ReLU"
+}

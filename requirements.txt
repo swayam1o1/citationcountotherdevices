@@ -1,0 +1,20 @@
+# Python dependencies for Citation Count Topic Analysis Pipeline
+
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# PDF extraction
+PyPDF2>=3.0.0
+
+# NLP and text processing
+nltk>=3.8.0
+scikit-learn>=1.3.0
+
+# LLaMA API interaction
+requests>=2.31.0
+
+# Optional: For local LLaMA inference (if not using Ollama)
+# torch>=2.0.0
+# transformers>=4.30.0

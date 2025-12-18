@@ -1,0 +1,7388 @@
+[
+  {
+    "experiment_id": 1,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.04091909726629432,
+      "rmse": 0.2022846936035802,
+      "mae": 0.15150616473077105,
+      "r2": 0.71379772692607,
+      "mape": 112.61552820181815
+    },
+    "val_metrics": {
+      "mse": 0.2189895314683588,
+      "rmse": 0.4679631731967365,
+      "mae": 0.20293304825676767,
+      "r2": 0.6377499966954914,
+      "mape": 151.57394299086164
+    },
+    "test_metrics": {
+      "mse": 0.7357334667700743,
+      "rmse": 0.857749069815919,
+      "mae": 0.2316023640420965,
+      "r2": 0.5820573344906341,
+      "mape": 125.50289278849198
+    },
+    "training_time": 5.22571873664856,
+    "final_epoch": 25,
+    "best_epoch": 15,
+    "n_params": 171009,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 2,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.0335682436469082,
+      "rmse": 0.18321638476650554,
+      "mae": 0.1213155619297722,
+      "r2": 0.9392186637288508,
+      "mape": 82.19704675748754
+    },
+    "val_metrics": {
+      "mse": 0.04011700440155428,
+      "rmse": 0.2002922974094468,
+      "mae": 0.12749054774665294,
+      "r2": 0.9748141308270253,
+      "mape": 62.14254120509955
+    },
+    "test_metrics": {
+      "mse": 0.08784842591022864,
+      "rmse": 0.29639235130183206,
+      "mae": 0.157647310818165,
+      "r2": 0.9434073479945797,
+      "mape": 83.58334866122303
+    },
+    "training_time": 1.8135709762573242,
+    "final_epoch": 45,
+    "best_epoch": 35,
+    "n_params": 43777,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 3,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.033920459048911354,
+      "rmse": 0.1841750771654823,
+      "mae": 0.11980922905324529,
+      "r2": 0.7627486153878008,
+      "mape": 75.29917873035302
+    },
+    "val_metrics": {
+      "mse": 0.16987663926189595,
+      "rmse": 0.4121609385445156,
+      "mae": 0.17262491288618584,
+      "r2": 0.7189919868709703,
+      "mape": 104.7184036324398
+    },
+    "test_metrics": {
+      "mse": 0.7429912210355655,
+      "rmse": 0.8619693852078306,
+      "mae": 0.1939652827688066,
+      "r2": 0.5779344757376568,
+      "mape": 86.55909226769306
+    },
+    "training_time": 1.5702579021453857,
+    "final_epoch": 38,
+    "best_epoch": 28,
+    "n_params": 169473,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 4,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.031987491380195514,
+      "rmse": 0.17885047212740454,
+      "mae": 0.08932004023707979,
+      "r2": 0.9420808997187666,
+      "mape": 70.39072110060013
+    },
+    "val_metrics": {
+      "mse": 0.029737920939095726,
+      "rmse": 0.17244686410339774,
+      "mae": 0.09301692832421114,
+      "r2": 0.9813302264857215,
+      "mape": 50.14422208892027
+    },
+    "test_metrics": {
+      "mse": 0.05362472185126652,
+      "rmse": 0.23157012296768018,
+      "mae": 0.10246790183171704,
+      "r2": 0.965454529308045,
+      "mape": 63.742161414766954
+    },
+    "training_time": 0.7745327949523926,
+    "final_epoch": 44,
+    "best_epoch": 34,
+    "n_params": 171009,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 5,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.08618252429561885,
+      "rmse": 0.29356860236683835,
+      "mae": 0.20438760979851572,
+      "r2": 0.860726140339948,
+      "mape": 126.17804888584448
+    },
+    "val_metrics": {
+      "mse": 0.09566545061883111,
+      "rmse": 0.3092983197801616,
+      "mae": 0.2202716350081047,
+      "r2": 0.7107426669010544,
+      "mape": 106.25309286686422
+    },
+    "test_metrics": {
+      "mse": 0.19366271966156878,
+      "rmse": 0.44007126657118706,
+      "mae": 0.23188192301630559,
+      "r2": 0.8830222103462886,
+      "mape": 129.99583202643424
+    },
+    "training_time": 2.4888219833374023,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 46081,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 6,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03066582204937927,
+      "rmse": 0.17511659558528217,
+      "mae": 0.09950268834097051,
+      "r2": 0.7855126685934387,
+      "mape": 74.86792259802995
+    },
+    "val_metrics": {
+      "mse": 0.13418654452124792,
+      "rmse": 0.3663148161366776,
+      "mae": 0.13148168643645367,
+      "r2": 0.7780301374667946,
+      "mape": 90.48490419202369
+    },
+    "test_metrics": {
+      "mse": 0.46249210744682673,
+      "rmse": 0.6800677226915175,
+      "mae": 0.15440794201660182,
+      "r2": 0.7372755312981054,
+      "mape": 77.19907846909055
+    },
+    "training_time": 0.6804549694061279,
+    "final_epoch": 14,
+    "best_epoch": 4,
+    "n_params": 9729,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 7,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03475382798989316,
+      "rmse": 0.18642378600890275,
+      "mae": 0.12139951283536592,
+      "r2": 0.7569197457119619,
+      "mape": 91.01480384066498
+    },
+    "val_metrics": {
+      "mse": 0.0898820265604618,
+      "rmse": 0.29980331312455805,
+      "mae": 0.14138952179100236,
+      "r2": 0.851318169410999,
+      "mape": 107.04165425182627
+    },
+    "test_metrics": {
+      "mse": 0.10201213098120958,
+      "rmse": 0.3193933796765512,
+      "mae": 0.15167875276530587,
+      "r2": 0.9420507237169065,
+      "mape": 93.57818204130281
+    },
+    "training_time": 0.43471503257751465,
+    "final_epoch": 14,
+    "best_epoch": 4,
+    "n_params": 46081,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 8,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.15090530958166448,
+      "rmse": 0.3884653260995947,
+      "mae": 0.12166139942122602,
+      "r2": 0.7267588241057754,
+      "mape": 80.6957325294436
+    },
+    "val_metrics": {
+      "mse": 0.45275393094442107,
+      "rmse": 0.6728699212659317,
+      "mae": 0.1598213857098038,
+      "r2": 0.7157564119649364,
+      "mape": 50.46084332817252
+    },
+    "test_metrics": {
+      "mse": 0.5555209995474674,
+      "rmse": 0.7453328112645164,
+      "mae": 0.14804072387494782,
+      "r2": 0.6421289706292557,
+      "mape": 72.12850901021329
+    },
+    "training_time": 2.197359800338745,
+    "final_epoch": 22,
+    "best_epoch": 12,
+    "n_params": 9601,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 9,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 19.707028942424547,
+      "rmse": 4.439259954364528,
+      "mae": 0.46784083993532977,
+      "r2": -34.68311662814989,
+      "mape": 104.06228847804412
+    },
+    "val_metrics": {
+      "mse": 66.72951325310993,
+      "rmse": 8.1688134544198,
+      "mae": 0.9626764739329109,
+      "r2": -40.893476739853384,
+      "mape": 92.02388324964706
+    },
+    "test_metrics": {
+      "mse": 59.51999668014782,
+      "rmse": 7.714920393636464,
+      "mae": 0.680734725457181,
+      "r2": -37.34325344571916,
+      "mape": 94.6931779542237
+    },
+    "training_time": 2.0062448978424072,
+    "final_epoch": 14,
+    "best_epoch": 4,
+    "n_params": 46593,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 10,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.035436615311776484,
+      "rmse": 0.18824615616733448,
+      "mae": 0.11505142762111235,
+      "r2": 0.9427332370675234,
+      "mape": 93.36191348616761
+    },
+    "val_metrics": {
+      "mse": 0.06888634470579764,
+      "rmse": 0.26246208241534175,
+      "mae": 0.12768296584742736,
+      "r2": 0.7917128887426009,
+      "mape": 62.89361707446641
+    },
+    "test_metrics": {
+      "mse": 0.08387174017227143,
+      "rmse": 0.2896061811706916,
+      "mae": 0.13684514510993862,
+      "r2": 0.9493390839656288,
+      "mape": 88.9424581694404
+    },
+    "training_time": 1.0651860237121582,
+    "final_epoch": 53,
+    "best_epoch": 43,
+    "n_params": 35585,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 11,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.02625538217156376,
+      "rmse": 0.1620351263509359,
+      "mae": 0.0839085914288628,
+      "r2": 0.9575704188085694,
+      "mape": 66.35659292103036
+    },
+    "val_metrics": {
+      "mse": 0.049769247756076274,
+      "rmse": 0.22309022335386253,
+      "mae": 0.11058877905922247,
+      "r2": 0.8495159978535707,
+      "mape": 54.421335730663756
+    },
+    "test_metrics": {
+      "mse": 0.07855923907893858,
+      "rmse": 0.2802842112551804,
+      "mae": 0.11300395221933268,
+      "r2": 0.9525479856918722,
+      "mape": 71.72726609211921
+    },
+    "training_time": 0.8840579986572266,
+    "final_epoch": 23,
+    "best_epoch": 13,
+    "n_params": 44545,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 12,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.02348103387567987,
+      "rmse": 0.153235224004404,
+      "mae": 0.08172238831096347,
+      "r2": 0.9574833693712361,
+      "mape": 62.680214316188845
+    },
+    "val_metrics": {
+      "mse": 0.02837400419788584,
+      "rmse": 0.16844584945283111,
+      "mae": 0.09435751407882127,
+      "r2": 0.9821865074847488,
+      "mape": 54.61412633442496
+    },
+    "test_metrics": {
+      "mse": 0.052948469080788214,
+      "rmse": 0.23010534344249423,
+      "mae": 0.1073605047549811,
+      "r2": 0.9658901767008222,
+      "mape": 66.78925569943463
+    },
+    "training_time": 1.5700390338897705,
+    "final_epoch": 45,
+    "best_epoch": 35,
+    "n_params": 171009,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 13,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.05851080055884678,
+      "rmse": 0.24189005882600215,
+      "mae": 0.11784186112282934,
+      "r2": 0.894055683053618,
+      "mape": 90.3239158449146
+    },
+    "val_metrics": {
+      "mse": 0.0691547232076261,
+      "rmse": 0.262972856408463,
+      "mae": 0.1232944208028518,
+      "r2": 0.9565839514344927,
+      "mape": 76.48871485375787
+    },
+    "test_metrics": {
+      "mse": 0.04483396775913427,
+      "rmse": 0.21174033096964373,
+      "mae": 0.11060773022396167,
+      "r2": 0.9711176027444393,
+      "mape": 78.32072345399389
+    },
+    "training_time": 1.1963391304016113,
+    "final_epoch": 100,
+    "best_epoch": 100,
+    "n_params": 2881,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 14,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.2466891971495535,
+      "rmse": 0.49667816254547925,
+      "mae": 0.32961578505266376,
+      "r2": 0.601341955294707,
+      "mape": 247.65099769024292
+    },
+    "val_metrics": {
+      "mse": 0.21217546136628374,
+      "rmse": 0.4606250767883613,
+      "mae": 0.36004524437410185,
+      "r2": 0.3584590078566079,
+      "mape": 214.95248978300418
+    },
+    "test_metrics": {
+      "mse": 0.8689305467280718,
+      "rmse": 0.932164441892133,
+      "mae": 0.38787909832297923,
+      "r2": 0.4751412409343966,
+      "mape": 226.32722034058887
+    },
+    "training_time": 0.9503738880157471,
+    "final_epoch": 18,
+    "best_epoch": 8,
+    "n_params": 2753,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 15,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03313406645755957,
+      "rmse": 0.18202765300239293,
+      "mae": 0.08594177891998121,
+      "r2": 0.9601581716944909,
+      "mape": 62.77864878868489
+    },
+    "val_metrics": {
+      "mse": 0.03157493284661534,
+      "rmse": 0.17769336748065567,
+      "mae": 0.08830036171201334,
+      "r2": 0.8295318572031123,
+      "mape": 75.01933180129613
+    },
+    "test_metrics": {
+      "mse": 0.10056131550319267,
+      "rmse": 0.3171140417944192,
+      "mae": 0.11434141266041677,
+      "r2": 0.95398754965486,
+      "mape": 69.44610036194312
+    },
+    "training_time": 2.771895170211792,
+    "final_epoch": 61,
+    "best_epoch": 51,
+    "n_params": 170497,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 16,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 32,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.18080771066483806,
+      "rmse": 0.4252148993918699,
+      "mae": 0.24228362735468076,
+      "r2": -0.26463146155952333,
+      "mape": 180.41438212509334
+    },
+    "val_metrics": {
+      "mse": 0.19724994376538998,
+      "rmse": 0.44412829651508356,
+      "mae": 0.2518439881359283,
+      "r2": 0.6737113765132156,
+      "mape": 202.23064666020414
+    },
+    "test_metrics": {
+      "mse": 0.18833808619951425,
+      "rmse": 0.4339793614902836,
+      "mae": 0.25597086747308667,
+      "r2": 0.8930121772104231,
+      "mape": 181.06847597982733
+    },
+    "training_time": 0.6303119659423828,
+    "final_epoch": 13,
+    "best_epoch": 3,
+    "n_params": 44289,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 17,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.02510751630266818,
+      "rmse": 0.15845351464283833,
+      "mae": 0.09567782266185855,
+      "r2": 0.8243893752029701,
+      "mape": 66.40564497544635
+    },
+    "val_metrics": {
+      "mse": 0.11348755387291717,
+      "rmse": 0.33687913837594213,
+      "mae": 0.14719301653949055,
+      "r2": 0.812270173419569,
+      "mape": 100.3388772992804
+    },
+    "test_metrics": {
+      "mse": 0.2732293350239069,
+      "rmse": 0.522713434898996,
+      "mae": 0.1548720856395156,
+      "r2": 0.8447886337472668,
+      "mape": 80.00924602043685
+    },
+    "training_time": 1.0547592639923096,
+    "final_epoch": 29,
+    "best_epoch": 19,
+    "n_params": 2753,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 18,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03978116669435355,
+      "rmse": 0.19945216643183786,
+      "mae": 0.10745549835880204,
+      "r2": 0.7217568056459722,
+      "mape": 70.08425678419489
+    },
+    "val_metrics": {
+      "mse": 0.1906471466298625,
+      "rmse": 0.4366315914244668,
+      "mae": 0.16454119357930452,
+      "r2": 0.6846336487703687,
+      "mape": 95.63687580645224
+    },
+    "test_metrics": {
+      "mse": 0.609031448349674,
+      "rmse": 0.7804046696103721,
+      "mae": 0.17440979171827298,
+      "r2": 0.6540320124083204,
+      "mape": 77.28728415763504
+    },
+    "training_time": 1.6657378673553467,
+    "final_epoch": 50,
+    "best_epoch": 50,
+    "n_params": 2753,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 19,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.027532078325156195,
+      "rmse": 0.16592793111817009,
+      "mae": 0.08902523040469572,
+      "r2": 0.955507234858259,
+      "mape": 71.41614485480794
+    },
+    "val_metrics": {
+      "mse": 0.07386253679896143,
+      "rmse": 0.27177663033999344,
+      "mae": 0.1196854225737037,
+      "r2": 0.77666670389169,
+      "mape": 62.93867935803805
+    },
+    "test_metrics": {
+      "mse": 0.07786094999010833,
+      "rmse": 0.27903575037996176,
+      "mae": 0.12026859056008522,
+      "r2": 0.9529697721580203,
+      "mape": 77.38140249867794
+    },
+    "training_time": 1.400911808013916,
+    "final_epoch": 11,
+    "best_epoch": 1,
+    "n_params": 9601,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 20,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.020938425832638746,
+      "rmse": 0.1447011604398484,
+      "mae": 0.0752843027903428,
+      "r2": 0.8535494312376408,
+      "mape": 77.80318197137677
+    },
+    "val_metrics": {
+      "mse": 0.12469739450724278,
+      "rmse": 0.3531251824880842,
+      "mae": 0.13215147328419644,
+      "r2": 0.7937269819729303,
+      "mape": 110.72975404992687
+    },
+    "test_metrics": {
+      "mse": 0.1507107449893423,
+      "rmse": 0.38821481809604114,
+      "mae": 0.12376105263521399,
+      "r2": 0.914386862462201,
+      "mape": 86.73841079728687
+    },
+    "training_time": 1.1351709365844727,
+    "final_epoch": 17,
+    "best_epoch": 7,
+    "n_params": 44033,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 21,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.04543137725790735,
+      "rmse": 0.21314637519298177,
+      "mae": 0.15477719507462093,
+      "r2": 0.682237285063404,
+      "mape": 118.51494451575309
+    },
+    "val_metrics": {
+      "mse": 0.20936439647152927,
+      "rmse": 0.45756354364342583,
+      "mae": 0.18398357737494228,
+      "r2": 0.6536717860204374,
+      "mape": 131.50893641437182
+    },
+    "test_metrics": {
+      "mse": 1.1814106032661515,
+      "rmse": 1.0869271379748284,
+      "mae": 0.24671296607863202,
+      "r2": 0.32888482189380963,
+      "mape": 125.23322512175265
+    },
+    "training_time": 1.369798183441162,
+    "final_epoch": 13,
+    "best_epoch": 3,
+    "n_params": 169985,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 22,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03337660358702049,
+      "rmse": 0.18269264787347217,
+      "mae": 0.09725247050378444,
+      "r2": 0.9460622853426424,
+      "mape": 70.74665245724428
+    },
+    "val_metrics": {
+      "mse": 0.05556745159171893,
+      "rmse": 0.23572749434828116,
+      "mae": 0.11146329702894296,
+      "r2": 0.83198435014363,
+      "mape": 57.146281937477205
+    },
+    "test_metrics": {
+      "mse": 0.05003806698977625,
+      "rmse": 0.22369190193159932,
+      "mae": 0.10538632185485178,
+      "r2": 0.9697755846595708,
+      "mape": 65.54750111989722
+    },
+    "training_time": 0.35181212425231934,
+    "final_epoch": 21,
+    "best_epoch": 11,
+    "n_params": 9857,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 23,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.40760789663824387,
+      "rmse": 0.6384417723161948,
+      "mae": 0.1516814948872206,
+      "r2": 0.5098747129444036,
+      "mape": 98.51041763270293
+    },
+    "val_metrics": {
+      "mse": 0.03770583200350952,
+      "rmse": 0.19417989598181765,
+      "mae": 0.10973407324500345,
+      "r2": 0.7964320879010602,
+      "mape": 107.19135485766411
+    },
+    "test_metrics": {
+      "mse": 1.4770311161193757,
+      "rmse": 1.2153316897536144,
+      "mae": 0.20005657551981634,
+      "r2": 0.32417529992920746,
+      "mape": 92.08199583926097
+    },
+    "training_time": 0.6138749122619629,
+    "final_epoch": 17,
+    "best_epoch": 7,
+    "n_params": 9857,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 24,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03457070118967124,
+      "rmse": 0.18593198000793526,
+      "mae": 0.10525211551652684,
+      "r2": 0.7582005976853861,
+      "mape": 83.71732038102188
+    },
+    "val_metrics": {
+      "mse": 0.13007656852008428,
+      "rmse": 0.3606612933488764,
+      "mae": 0.1517609811723469,
+      "r2": 0.7848288132300609,
+      "mape": 113.72622464857547
+    },
+    "test_metrics": {
+      "mse": 0.6387370248996312,
+      "rmse": 0.7992102507473432,
+      "mae": 0.16709001676892143,
+      "r2": 0.6371573853802943,
+      "mape": 87.7499347096454
+    },
+    "training_time": 0.5366799831390381,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 169473,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 25,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.055394836275814686,
+      "rmse": 0.23536107638225715,
+      "mae": 0.10542063267354677,
+      "r2": 0.8996976962279746,
+      "mape": 73.94243111441213
+    },
+    "val_metrics": {
+      "mse": 0.17304799175656396,
+      "rmse": 0.41599037459605237,
+      "mae": 0.13911041207611055,
+      "r2": 0.8913586857732086,
+      "mape": 61.297783498005096
+    },
+    "test_metrics": {
+      "mse": 0.4461942731521478,
+      "rmse": 0.6679777489947909,
+      "mae": 0.15004438844466508,
+      "r2": 0.7125581139824291,
+      "mape": 70.95618097220401
+    },
+    "training_time": 8.004656791687012,
+    "final_epoch": 200,
+    "best_epoch": 200,
+    "n_params": 36097,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 26,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 64,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.09065542530072376,
+      "rmse": 0.3010903939030997,
+      "mae": 0.14391604569270627,
+      "r2": 0.8909920128753082,
+      "mape": 104.73074825306803
+    },
+    "val_metrics": {
+      "mse": 0.05862811380632381,
+      "rmse": 0.2421324303068959,
+      "mae": 0.13838360461367008,
+      "r2": 0.6834759483163899,
+      "mape": 125.73771562262131
+    },
+    "test_metrics": {
+      "mse": 0.2333309788565856,
+      "rmse": 0.4830434544185291,
+      "mae": 0.17432644693049287,
+      "r2": 0.8932379710338941,
+      "mape": 108.24300235068816
+    },
+    "training_time": 0.612541913986206,
+    "final_epoch": 16,
+    "best_epoch": 6,
+    "n_params": 35585,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 27,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.05520395152125844,
+      "rmse": 0.23495521173461645,
+      "mae": 0.12905153907858752,
+      "r2": 0.9107885565003935,
+      "mape": 101.41239545934744
+    },
+    "val_metrics": {
+      "mse": 0.0477109717362577,
+      "rmse": 0.21842841329886023,
+      "mae": 0.12788064389439982,
+      "r2": 0.8557394717244714,
+      "mape": 71.60174394068774
+    },
+    "test_metrics": {
+      "mse": 0.0678253652865029,
+      "rmse": 0.2604330341690603,
+      "mae": 0.13152359976663608,
+      "r2": 0.9590315506901087,
+      "mape": 97.08300820945438
+    },
+    "training_time": 2.267195224761963,
+    "final_epoch": 18,
+    "best_epoch": 8,
+    "n_params": 36353,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 28,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.039966990597089413,
+      "rmse": 0.19991745946037182,
+      "mae": 0.13014638547544616,
+      "r2": 0.7204570892077438,
+      "mape": 111.86650766939168
+    },
+    "val_metrics": {
+      "mse": 0.1661159281444104,
+      "rmse": 0.40757321813928155,
+      "mae": 0.18103961667453483,
+      "r2": 0.7252129126184337,
+      "mape": 138.97513190504566
+    },
+    "test_metrics": {
+      "mse": 0.17418134726441928,
+      "rmse": 0.4173503890790319,
+      "mae": 0.1637244474404862,
+      "r2": 0.901054091127196,
+      "mape": 104.3860654944674
+    },
+    "training_time": 0.19225168228149414,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 2945,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 29,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.036540728430801174,
+      "rmse": 0.1911562932021888,
+      "mae": 0.09322943156423251,
+      "r2": 0.9409489531092072,
+      "mape": 75.02989228370754
+    },
+    "val_metrics": {
+      "mse": 0.04893811520291499,
+      "rmse": 0.22121960854073264,
+      "mae": 0.09915946022754274,
+      "r2": 0.8520290387081739,
+      "mape": 55.23638957977865
+    },
+    "test_metrics": {
+      "mse": 0.05664081344172916,
+      "rmse": 0.23799330545569797,
+      "mae": 0.10559522534277664,
+      "r2": 0.9657873380474036,
+      "mape": 75.65834396863494
+    },
+    "training_time": 8.748650074005127,
+    "final_epoch": 63,
+    "best_epoch": 53,
+    "n_params": 2945,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 30,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03570739245699062,
+      "rmse": 0.1889639977799756,
+      "mae": 0.09850035877243048,
+      "r2": 0.9353453504710204,
+      "mape": 74.50062871576625
+    },
+    "val_metrics": {
+      "mse": 0.029129112497832243,
+      "rmse": 0.17067253000360733,
+      "mae": 0.09257019852556941,
+      "r2": 0.981712442705048,
+      "mape": 49.138936644748036
+    },
+    "test_metrics": {
+      "mse": 0.05659598687965112,
+      "rmse": 0.23789911071639405,
+      "mae": 0.11223369870745051,
+      "r2": 0.9635404168350556,
+      "mape": 67.22198313209937
+    },
+    "training_time": 2.4525539875030518,
+    "final_epoch": 56,
+    "best_epoch": 46,
+    "n_params": 2881,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 31,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.028887921059516392,
+      "rmse": 0.16996446999157322,
+      "mae": 0.10255233240128413,
+      "r2": 0.7979479210450681,
+      "mape": 80.40237181427442
+    },
+    "val_metrics": {
+      "mse": 0.24326742899639658,
+      "rmse": 0.49322148067211813,
+      "mae": 0.16942517762841067,
+      "r2": 0.597589773506791,
+      "mape": 112.45899919313578
+    },
+    "test_metrics": {
+      "mse": 1.2162451340830556,
+      "rmse": 1.1028350439132117,
+      "mae": 0.19646088409771384,
+      "r2": 0.3090966277733228,
+      "mape": 84.52839983320288
+    },
+    "training_time": 1.9114990234375,
+    "final_epoch": 23,
+    "best_epoch": 13,
+    "n_params": 44289,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 32,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.10197808309272564,
+      "rmse": 0.3193400743607442,
+      "mae": 0.1607246281697025,
+      "r2": 0.2867301300681083,
+      "mape": 74.05761972996966
+    },
+    "val_metrics": {
+      "mse": 0.4911027463690696,
+      "rmse": 0.7007872333091333,
+      "mae": 0.23573780239669787,
+      "r2": 0.18762339778441284,
+      "mape": 77.18545429553627
+    },
+    "test_metrics": {
+      "mse": 1.447839052871497,
+      "rmse": 1.2032618388661285,
+      "mae": 0.24719503733291026,
+      "r2": 0.1775367842893375,
+      "mape": 71.63975373532601
+    },
+    "training_time": 1.6937649250030518,
+    "final_epoch": 50,
+    "best_epoch": 50,
+    "n_params": 46081,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 33,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 32,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.032341154982005925,
+      "rmse": 0.1798364673307556,
+      "mae": 0.10625675872564432,
+      "r2": 0.7737948124942935,
+      "mape": 80.4285090700744
+    },
+    "val_metrics": {
+      "mse": 0.17249798996971902,
+      "rmse": 0.4153287733467536,
+      "mae": 0.15759531426154894,
+      "r2": 0.7146557782120264,
+      "mape": 101.67766969809335
+    },
+    "test_metrics": {
+      "mse": 0.49561713404475344,
+      "rmse": 0.7040008054290516,
+      "mae": 0.16066755608474517,
+      "r2": 0.7184584425877278,
+      "mape": 79.46256919344204
+    },
+    "training_time": 0.5071287155151367,
+    "final_epoch": 14,
+    "best_epoch": 4,
+    "n_params": 9857,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 34,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03892283925209363,
+      "rmse": 0.1972887205394511,
+      "mae": 0.09983728412487042,
+      "r2": 0.9531975020140929,
+      "mape": 69.283775211803
+    },
+    "val_metrics": {
+      "mse": 0.03204827014695201,
+      "rmse": 0.17902030652122125,
+      "mae": 0.09883376349470657,
+      "r2": 0.8269763828685553,
+      "mape": 79.72315336513242
+    },
+    "test_metrics": {
+      "mse": 0.17294889197923616,
+      "rmse": 0.41587124447265666,
+      "mae": 0.1362037550292011,
+      "r2": 0.920866167426092,
+      "mape": 72.63950269084653
+    },
+    "training_time": 0.761044979095459,
+    "final_epoch": 33,
+    "best_epoch": 23,
+    "n_params": 170497,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 35,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.21421015687984685,
+      "rmse": 0.4628284313650652,
+      "mae": 0.12582754275534824,
+      "r2": 0.6538291774245681,
+      "mape": 87.07400627444216
+    },
+    "val_metrics": {
+      "mse": 0.07763439128562137,
+      "rmse": 0.2786294874660996,
+      "mae": 0.13547012317212231,
+      "r2": 0.7652619954772002,
+      "mape": 66.86042815790442
+    },
+    "test_metrics": {
+      "mse": 0.9514904016653126,
+      "rmse": 0.9754436947693663,
+      "mae": 0.21305274821032666,
+      "r2": 0.425272740886651,
+      "mape": 97.28357545281496
+    },
+    "training_time": 0.7331042289733887,
+    "final_epoch": 40,
+    "best_epoch": 30,
+    "n_params": 46081,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 36,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03400161021181095,
+      "rmse": 0.18439525539397958,
+      "mae": 0.0893251715358752,
+      "r2": 0.959114999726792,
+      "mape": 62.83738929687653
+    },
+    "val_metrics": {
+      "mse": 0.03311868898389497,
+      "rmse": 0.18198540871150898,
+      "mae": 0.09459681988754992,
+      "r2": 0.8211973583482219,
+      "mape": 71.449820298148
+    },
+    "test_metrics": {
+      "mse": 0.060062096051397826,
+      "rmse": 0.24507569453415373,
+      "mae": 0.10425035782770882,
+      "r2": 0.9725182173844749,
+      "mape": 65.83395662624689
+    },
+    "training_time": 2.59592604637146,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 9985,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 37,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.061552461752760634,
+      "rmse": 0.2480976859077098,
+      "mae": 0.12669809847806904,
+      "r2": 0.569480862388253,
+      "mape": 68.95812214365621
+    },
+    "val_metrics": {
+      "mse": 0.36652514641585265,
+      "rmse": 0.6054132030405784,
+      "mae": 0.19861729527951066,
+      "r2": 0.3936982530166643,
+      "mape": 91.63482167315702
+    },
+    "test_metrics": {
+      "mse": 1.4096806778824207,
+      "rmse": 1.1872997422228393,
+      "mae": 0.21519519878697066,
+      "r2": 0.1992131299698643,
+      "mape": 70.47207540324608
+    },
+    "training_time": 10.517257928848267,
+    "final_epoch": 300,
+    "best_epoch": 300,
+    "n_params": 11649,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 38,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 32,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.036452731837199825,
+      "rmse": 0.19092598523302118,
+      "mae": 0.10444717549844897,
+      "r2": 0.9339957796093111,
+      "mape": 79.90782202823145
+    },
+    "val_metrics": {
+      "mse": 0.03659630536663071,
+      "rmse": 0.1913016083743958,
+      "mae": 0.1090248208091999,
+      "r2": 0.9770244619974047,
+      "mape": 59.129098237873535
+    },
+    "test_metrics": {
+      "mse": 0.05838845479488703,
+      "rmse": 0.2416370310918569,
+      "mae": 0.11373547388364291,
+      "r2": 0.9623856948021136,
+      "mape": 69.84263096623576
+    },
+    "training_time": 1.8011209964752197,
+    "final_epoch": 19,
+    "best_epoch": 9,
+    "n_params": 9985,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 39,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03606457556118246,
+      "rmse": 0.18990675491193687,
+      "mae": 0.09046899968236408,
+      "r2": 0.9566344013566779,
+      "mape": 65.89823181401948
+    },
+    "val_metrics": {
+      "mse": 0.04061748680481505,
+      "rmse": 0.2015378049022442,
+      "mae": 0.09781863551077549,
+      "r2": 0.7807125172892925,
+      "mape": 71.52110185014301
+    },
+    "test_metrics": {
+      "mse": 0.06098367383074165,
+      "rmse": 0.2469487271292194,
+      "mae": 0.10646463683423611,
+      "r2": 0.9720965437856456,
+      "mape": 65.95412946757223
+    },
+    "training_time": 9.83302903175354,
+    "final_epoch": 50,
+    "best_epoch": 50,
+    "n_params": 9985,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 40,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.003,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.10399593120962108,
+      "rmse": 0.32248400147855566,
+      "mae": 0.1311131431909553,
+      "r2": 0.874950814110535,
+      "mape": 81.81576967122963
+    },
+    "val_metrics": {
+      "mse": 0.05564118214050423,
+      "rmse": 0.2358838318759983,
+      "mae": 0.12148882107335779,
+      "r2": 0.699601926990896,
+      "mape": 98.42765088714431
+    },
+    "test_metrics": {
+      "mse": 0.08048155138062568,
+      "rmse": 0.2836927058995802,
+      "mae": 0.14356543143351866,
+      "r2": 0.9631751696159613,
+      "mape": 89.18201754686098
+    },
+    "training_time": 1.817188024520874,
+    "final_epoch": 17,
+    "best_epoch": 7,
+    "n_params": 11649,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 41,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 32,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.05322144806534769,
+      "rmse": 0.23069774178640695,
+      "mae": 0.10608627758414728,
+      "r2": 0.9139923488045848,
+      "mape": 81.87467460471025
+    },
+    "val_metrics": {
+      "mse": 0.04485668671924942,
+      "rmse": 0.2117939723392746,
+      "mae": 0.1062655288353324,
+      "r2": 0.8643697856631335,
+      "mape": 58.03250293558732
+    },
+    "test_metrics": {
+      "mse": 0.09479402340385701,
+      "rmse": 0.3078863806728986,
+      "mae": 0.11977528178755667,
+      "r2": 0.9427417143085496,
+      "mape": 77.83765229147707
+    },
+    "training_time": 2.709232807159424,
+    "final_epoch": 63,
+    "best_epoch": 53,
+    "n_params": 2945,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 42,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.025763184989098454,
+      "rmse": 0.1605091430078002,
+      "mae": 0.09126780170936517,
+      "r2": 0.8198034023693437,
+      "mape": 68.81104656279055
+    },
+    "val_metrics": {
+      "mse": 0.13599002770412225,
+      "rmse": 0.3687682574519155,
+      "mae": 0.12820170578082193,
+      "r2": 0.7750468360067875,
+      "mape": 80.21028422932102
+    },
+    "test_metrics": {
+      "mse": 0.18555649670651994,
+      "rmse": 0.43076269186933996,
+      "mae": 0.12973267872418087,
+      "r2": 0.8945922941679385,
+      "mape": 69.75812574984647
+    },
+    "training_time": 0.4615449905395508,
+    "final_epoch": 25,
+    "best_epoch": 15,
+    "n_params": 44289,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 43,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03129876836532706,
+      "rmse": 0.17691457928991342,
+      "mae": 0.09796634513685913,
+      "r2": 0.9433279564788618,
+      "mape": 71.23171728219228
+    },
+    "val_metrics": {
+      "mse": 0.030845683883708785,
+      "rmse": 0.17562939356414342,
+      "mae": 0.10251827808631879,
+      "r2": 0.980634761482442,
+      "mape": 57.49123528350329
+    },
+    "test_metrics": {
+      "mse": 0.060941341573990816,
+      "rmse": 0.2468630016304404,
+      "mae": 0.12357318409376684,
+      "r2": 0.960741104912174,
+      "mape": 73.6225935826582
+    },
+    "training_time": 1.3529391288757324,
+    "final_epoch": 59,
+    "best_epoch": 49,
+    "n_params": 2817,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 44,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.037221250282163464,
+      "rmse": 0.19292809614507542,
+      "mae": 0.0942143501216506,
+      "r2": 0.9398492068950314,
+      "mape": 76.54622147233574
+    },
+    "val_metrics": {
+      "mse": 0.05420752797657918,
+      "rmse": 0.23282510168918466,
+      "mae": 0.10103621620730656,
+      "r2": 0.836096261764691,
+      "mape": 57.1285120743921
+    },
+    "test_metrics": {
+      "mse": 0.060895742841144525,
+      "rmse": 0.24677062799519825,
+      "mae": 0.11261391787100329,
+      "r2": 0.9632172396973132,
+      "mape": 77.65618793549433
+    },
+    "training_time": 1.3309321403503418,
+    "final_epoch": 64,
+    "best_epoch": 54,
+    "n_params": 46081,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 45,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.2695013283487766,
+      "rmse": 0.5191351734844949,
+      "mae": 0.2625306870945177,
+      "r2": 0.675939997708044,
+      "mape": 176.44948542554866
+    },
+    "val_metrics": {
+      "mse": 0.10487230632797,
+      "rmse": 0.32383993936506655,
+      "mae": 0.24184697000236127,
+      "r2": 0.433810758128922,
+      "mape": 180.59654531294098
+    },
+    "test_metrics": {
+      "mse": 1.0611861855036144,
+      "rmse": 1.0301389156340102,
+      "mae": 0.3151540558634435,
+      "r2": 0.5144477135854155,
+      "mape": 180.0246809186393
+    },
+    "training_time": 0.5373799800872803,
+    "final_epoch": 17,
+    "best_epoch": 7,
+    "n_params": 11649,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 46,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.04065468609416646,
+      "rmse": 0.2016300723953807,
+      "mae": 0.11854450261452716,
+      "r2": 0.7156471098192618,
+      "mape": 73.09466394797595
+    },
+    "val_metrics": {
+      "mse": 0.18591119987004404,
+      "rmse": 0.43117421058087885,
+      "mae": 0.1660708349544899,
+      "r2": 0.6924677982746436,
+      "mape": 81.18979241886784
+    },
+    "test_metrics": {
+      "mse": 0.35985016085206717,
+      "rmse": 0.5998751210477621,
+      "mae": 0.16241349427543272,
+      "r2": 0.7955825822756981,
+      "mape": 75.31589598935973
+    },
+    "training_time": 1.6999080181121826,
+    "final_epoch": 100,
+    "best_epoch": 100,
+    "n_params": 44033,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 47,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.06712430666143125,
+      "rmse": 0.2590835901044897,
+      "mae": 0.22031832537854398,
+      "r2": 0.878459382681108,
+      "mape": 149.46583305995856
+    },
+    "val_metrics": {
+      "mse": 0.058878779864725485,
+      "rmse": 0.24264950002982796,
+      "mae": 0.20920829848146885,
+      "r2": 0.963035294662233,
+      "mape": 135.8212446248038
+    },
+    "test_metrics": {
+      "mse": 0.09849998770655792,
+      "rmse": 0.313847076944422,
+      "mae": 0.23840838560693983,
+      "r2": 0.9365455274917298,
+      "mape": 142.28141451310367
+    },
+    "training_time": 0.7750611305236816,
+    "final_epoch": 41,
+    "best_epoch": 31,
+    "n_params": 36353,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 48,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.040659675058517857,
+      "rmse": 0.2016424435938968,
+      "mae": 0.12078229331959618,
+      "r2": 0.9263783530528844,
+      "mape": 90.3814976923295
+    },
+    "val_metrics": {
+      "mse": 0.037064023856748333,
+      "rmse": 0.1925201907768334,
+      "mae": 0.11752904798286555,
+      "r2": 0.9767308235047603,
+      "mape": 67.60185119721864
+    },
+    "test_metrics": {
+      "mse": 0.0709876233874791,
+      "rmse": 0.2664350265777364,
+      "mae": 0.13769968314726164,
+      "r2": 0.9542692105699793,
+      "mape": 76.07991759531933
+    },
+    "training_time": 0.7549560070037842,
+    "final_epoch": 33,
+    "best_epoch": 23,
+    "n_params": 169985,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 49,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.029431493564982786,
+      "rmse": 0.17155609451425147,
+      "mae": 0.09159771504281189,
+      "r2": 0.9524377159075217,
+      "mape": 78.9736959395342
+    },
+    "val_metrics": {
+      "mse": 0.06577336987779812,
+      "rmse": 0.2564631940021767,
+      "mae": 0.1113414171705012,
+      "r2": 0.8011253860540811,
+      "mape": 60.16777868331968
+    },
+    "test_metrics": {
+      "mse": 0.0856274815996195,
+      "rmse": 0.29262173808454406,
+      "mae": 0.11996009083832515,
+      "r2": 0.948278566217383,
+      "mape": 76.37756116771483
+    },
+    "training_time": 0.24552607536315918,
+    "final_epoch": 15,
+    "best_epoch": 5,
+    "n_params": 35585,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 50,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.026258011963768244,
+      "rmse": 0.16204324103080708,
+      "mae": 0.09252140134433527,
+      "r2": 0.9575661689758636,
+      "mape": 79.63153828080698
+    },
+    "val_metrics": {
+      "mse": 0.07346655536216741,
+      "rmse": 0.2710471460136915,
+      "mae": 0.11623911737622498,
+      "r2": 0.7778640069266185,
+      "mape": 59.14485868627503
+    },
+    "test_metrics": {
+      "mse": 0.08126543276446539,
+      "rmse": 0.2850709258491041,
+      "mae": 0.12482083457022501,
+      "r2": 0.9509133677526996,
+      "mape": 80.17389053655981
+    },
+    "training_time": 0.5628259181976318,
+    "final_epoch": 15,
+    "best_epoch": 5,
+    "n_params": 9601,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 51,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.41257594263124825,
+      "rmse": 0.6423207474706452,
+      "mae": 0.14756090088046647,
+      "r2": 0.5039009205117517,
+      "mape": 98.70969737250387
+    },
+    "val_metrics": {
+      "mse": 0.037834503973028226,
+      "rmse": 0.19451093535590286,
+      "mae": 0.11702931040966087,
+      "r2": 0.7957374079858115,
+      "mape": 113.03136922611831
+    },
+    "test_metrics": {
+      "mse": 1.480399175512967,
+      "rmse": 1.216716555124063,
+      "mae": 0.21291915621084542,
+      "r2": 0.32263422357363625,
+      "mape": 93.81588636342816
+    },
+    "training_time": 5.563678026199341,
+    "final_epoch": 45,
+    "best_epoch": 35,
+    "n_params": 46081,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 52,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.029431493564982786,
+      "rmse": 0.17155609451425147,
+      "mae": 0.09159771504281189,
+      "r2": 0.9524377159075217,
+      "mape": 78.9736959395342
+    },
+    "val_metrics": {
+      "mse": 0.06577336987779812,
+      "rmse": 0.2564631940021767,
+      "mae": 0.1113414171705012,
+      "r2": 0.8011253860540811,
+      "mape": 60.16777868331968
+    },
+    "test_metrics": {
+      "mse": 0.0856274815996195,
+      "rmse": 0.29262173808454406,
+      "mae": 0.11996009083832515,
+      "r2": 0.948278566217383,
+      "mape": 76.37756116771483
+    },
+    "training_time": 0.2528219223022461,
+    "final_epoch": 15,
+    "best_epoch": 5,
+    "n_params": 35585,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 53,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03501943947699683,
+      "rmse": 0.1871348163143268,
+      "mae": 0.0877354180087425,
+      "r2": 0.9578911179892515,
+      "mape": 63.22871718013001
+    },
+    "val_metrics": {
+      "mse": 0.03321860570949262,
+      "rmse": 0.18225972048012315,
+      "mae": 0.08893663713291398,
+      "r2": 0.8206579235145924,
+      "mape": 75.15174824024204
+    },
+    "test_metrics": {
+      "mse": 0.09731742131327428,
+      "rmse": 0.3119574030429063,
+      "mae": 0.12178962808039458,
+      "r2": 0.9554718134554242,
+      "mape": 74.600066021941
+    },
+    "training_time": 2.33654522895813,
+    "final_epoch": 13,
+    "best_epoch": 3,
+    "n_params": 11777,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 54,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.051583408536126286,
+      "rmse": 0.22711981097237266,
+      "mae": 0.11029157760664267,
+      "r2": 0.9065989709433266,
+      "mape": 86.67564810073502
+    },
+    "val_metrics": {
+      "mse": 0.04706486222062179,
+      "rmse": 0.21694437586769055,
+      "mae": 0.10507609416798867,
+      "r2": 0.97045219402058,
+      "mape": 66.44214589046295
+    },
+    "test_metrics": {
+      "mse": 0.049912871088908684,
+      "rmse": 0.22341188663298264,
+      "mae": 0.11447423722818166,
+      "r2": 0.9678457329786131,
+      "mape": 81.64377611046567
+    },
+    "training_time": 2.2836551666259766,
+    "final_epoch": 208,
+    "best_epoch": 198,
+    "n_params": 2817,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 55,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.1445021125913512,
+      "rmse": 0.3801343349282609,
+      "mae": 0.19595142322092246,
+      "r2": 0.8262444373671365,
+      "mape": 111.75232496085879
+    },
+    "val_metrics": {
+      "mse": 0.09290515375886634,
+      "rmse": 0.30480346743248565,
+      "mae": 0.1839894839436281,
+      "r2": 0.49841955026577633,
+      "mape": 105.20457900466185
+    },
+    "test_metrics": {
+      "mse": 1.1012465217049827,
+      "rmse": 1.0494029358187362,
+      "mae": 0.2499696336121457,
+      "r2": 0.49611785959482646,
+      "mape": 102.81974015677382
+    },
+    "training_time": 0.3788490295410156,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 9857,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 56,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.10904828404670472,
+      "rmse": 0.3302245963684485,
+      "mae": 0.18478653028556855,
+      "r2": 0.8237743030548211,
+      "mape": 139.8046099460162
+    },
+    "val_metrics": {
+      "mse": 0.22056147783501373,
+      "rmse": 0.4696397319595242,
+      "mae": 0.20515111099522004,
+      "r2": 0.3331027612348919,
+      "mape": 102.9053302732223
+    },
+    "test_metrics": {
+      "mse": 0.5094262207263528,
+      "rmse": 0.7137410039547628,
+      "mae": 0.2314966231317614,
+      "r2": 0.692292076676655,
+      "mape": 129.6706554656061
+    },
+    "training_time": 0.945166826248169,
+    "final_epoch": 14,
+    "best_epoch": 4,
+    "n_params": 44033,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 57,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.5753978717137043,
+      "rmse": 0.7585498478766601,
+      "mae": 0.17117247658640636,
+      "r2": 0.3081168216543373,
+      "mape": 79.5474170247406
+    },
+    "val_metrics": {
+      "mse": 0.06073322592019026,
+      "rmse": 0.2464411205951439,
+      "mae": 0.12952279641676334,
+      "r2": 0.6721107760079235,
+      "mape": 71.21385790522548
+    },
+    "test_metrics": {
+      "mse": 1.792895069454946,
+      "rmse": 1.338990317162505,
+      "mae": 0.21613475970407775,
+      "r2": 0.17964979928367208,
+      "mape": 76.2744117526233
+    },
+    "training_time": 0.7227709293365479,
+    "final_epoch": 50,
+    "best_epoch": 50,
+    "n_params": 9985,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 58,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.03136373000017211,
+      "rmse": 0.17709808017076897,
+      "mae": 0.11611600122430552,
+      "r2": 0.7806312597829416,
+      "mape": 89.33867015356903
+    },
+    "val_metrics": {
+      "mse": 0.29279438597523094,
+      "rmse": 0.5411047828057252,
+      "mae": 0.21096178972317275,
+      "r2": 0.5156628420733711,
+      "mape": 149.84696814708093
+    },
+    "test_metrics": {
+      "mse": 1.2725663640577045,
+      "rmse": 1.128080832235751,
+      "mae": 0.23269447226604667,
+      "r2": 0.27710264347937863,
+      "mape": 104.62349067602048
+    },
+    "training_time": 1.0258350372314453,
+    "final_epoch": 48,
+    "best_epoch": 38,
+    "n_params": 9601,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 59,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.15646462435369818,
+      "rmse": 0.3955560950784328,
+      "mae": 0.2147778541398832,
+      "r2": 0.7166926858785146,
+      "mape": 154.15668390553552
+    },
+    "val_metrics": {
+      "mse": 0.417419737930887,
+      "rmse": 0.646080287526935,
+      "mae": 0.24556319532925386,
+      "r2": 0.7379395828134814,
+      "mape": 141.22526316457433
+    },
+    "test_metrics": {
+      "mse": 0.7224981787689093,
+      "rmse": 0.8499989286869186,
+      "mae": 0.25168154196524023,
+      "r2": 0.5345609487937559,
+      "mape": 136.79729414066063
+    },
+    "training_time": 8.548971891403198,
+    "final_epoch": 200,
+    "best_epoch": 197,
+    "n_params": 44545,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 60,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.0299866939711278,
+      "rmse": 0.1731666653000161,
+      "mae": 0.0996633891791821,
+      "r2": 0.7902627245010504,
+      "mape": 67.02545138948904
+    },
+    "val_metrics": {
+      "mse": 0.172537514240387,
+      "rmse": 0.4153763525291094,
+      "mae": 0.15489258000791734,
+      "r2": 0.7145903976110265,
+      "mape": 77.55762614660472
+    },
+    "test_metrics": {
+      "mse": 0.2523870741660484,
+      "rmse": 0.5023814030853933,
+      "mae": 0.14429578494743256,
+      "r2": 0.856628342625016,
+      "mape": 68.58848719500484
+    },
+    "training_time": 0.20116400718688965,
+    "final_epoch": 11,
+    "best_epoch": 1,
+    "n_params": 36097,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 61,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.030611972782562794,
+      "rmse": 0.17496277541969546,
+      "mae": 0.09229247890586798,
+      "r2": 0.9445715232768339,
+      "mape": 84.76307635411767
+    },
+    "val_metrics": {
+      "mse": 0.04240869233997706,
+      "rmse": 0.2059337086054079,
+      "mae": 0.10602090679771684,
+      "r2": 0.9733753855003636,
+      "mape": 56.67540413972297
+    },
+    "test_metrics": {
+      "mse": 0.06227340743301045,
+      "rmse": 0.24954640336620854,
+      "mae": 0.10993836241393645,
+      "r2": 0.9598829775316694,
+      "mape": 71.9053953823345
+    },
+    "training_time": 0.8521583080291748,
+    "final_epoch": 37,
+    "best_epoch": 27,
+    "n_params": 170497,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 62,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.04302999207507326,
+      "rmse": 0.20743671824215032,
+      "mae": 0.09997305979156906,
+      "r2": 0.9220864682236418,
+      "mape": 75.36717761315937
+    },
+    "val_metrics": {
+      "mse": 0.07601271003403445,
+      "rmse": 0.2757040261476688,
+      "mae": 0.12333499095118848,
+      "r2": 0.9522784365642645,
+      "mape": 54.14736681128587
+    },
+    "test_metrics": {
+      "mse": 0.08971429160420996,
+      "rmse": 0.2995234408259393,
+      "mae": 0.12256388784774812,
+      "r2": 0.9422053425310299,
+      "mape": 66.45985851054056
+    },
+    "training_time": 2.6058621406555176,
+    "final_epoch": 18,
+    "best_epoch": 8,
+    "n_params": 169473,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 63,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.3590226177618735,
+      "rmse": 0.5991849612280614,
+      "mae": 0.2610041808229766,
+      "r2": 0.5682957444120333,
+      "mape": 177.8195729250398
+    },
+    "val_metrics": {
+      "mse": 0.08804556952326165,
+      "rmse": 0.29672473695878754,
+      "mae": 0.22514208735177063,
+      "r2": 0.5246556883894198,
+      "mape": 183.32336158970762
+    },
+    "test_metrics": {
+      "mse": 0.7837928528504902,
+      "rmse": 0.8853207626902749,
+      "mae": 0.2862449582113648,
+      "r2": 0.6413707443841679,
+      "mape": 180.12979509522427
+    },
+    "training_time": 1.0178301334381104,
+    "final_epoch": 26,
+    "best_epoch": 16,
+    "n_params": 46081,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 64,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.039980635828417876,
+      "rmse": 0.199951583710702,
+      "mae": 0.10548776284902725,
+      "r2": 0.9353899469875497,
+      "mape": 83.94534899108041
+    },
+    "val_metrics": {
+      "mse": 0.05942664827408103,
+      "rmse": 0.24377581560540623,
+      "mae": 0.11507769403750945,
+      "r2": 0.8203155508746846,
+      "mape": 60.86308521007554
+    },
+    "test_metrics": {
+      "mse": 0.07802563946444269,
+      "rmse": 0.2793306991084988,
+      "mae": 0.11948674692776821,
+      "r2": 0.9528702950324252,
+      "mape": 74.78380985960408
+    },
+    "training_time": 5.337831020355225,
+    "final_epoch": 43,
+    "best_epoch": 33,
+    "n_params": 169473,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 65,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.044042389956722654,
+      "rmse": 0.209862788404049,
+      "mae": 0.09644309938140183,
+      "r2": 0.9202533399631349,
+      "mape": 80.17400373260885
+    },
+    "val_metrics": {
+      "mse": 0.0961686616274481,
+      "rmse": 0.31011072478624163,
+      "mae": 0.11896654745308677,
+      "r2": 0.9396243222438826,
+      "mape": 59.06659850390572
+    },
+    "test_metrics": {
+      "mse": 0.16442339718800442,
+      "rmse": 0.4054915500821249,
+      "mae": 0.12234251637773559,
+      "r2": 0.8940771447843746,
+      "mape": 71.03053345283811
+    },
+    "training_time": 1.5032691955566406,
+    "final_epoch": 26,
+    "best_epoch": 16,
+    "n_params": 9857,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 66,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.10326654041496244,
+      "rmse": 0.3213511170277185,
+      "mae": 0.14268496098803038,
+      "r2": 0.833117795343299,
+      "mape": 96.12690872879256
+    },
+    "val_metrics": {
+      "mse": 0.06602175000211834,
+      "rmse": 0.25694697897060076,
+      "mae": 0.1551179771956615,
+      "r2": 0.8003743754029955,
+      "mape": 76.80399978065945
+    },
+    "test_metrics": {
+      "mse": 0.5769674071906221,
+      "rmse": 0.759583706506809,
+      "mae": 0.19309875187475622,
+      "r2": 0.6514952794562798,
+      "mape": 94.052954512815
+    },
+    "training_time": 41.03414177894592,
+    "final_epoch": 17,
+    "best_epoch": 7,
+    "n_params": 9729,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 67,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.02101636944405263,
+      "rmse": 0.14497023640752135,
+      "mae": 0.07255133565374809,
+      "r2": 0.8530042667484764,
+      "mape": 66.6905002529982
+    },
+    "val_metrics": {
+      "mse": 0.15503512693892327,
+      "rmse": 0.3937450024304096,
+      "mae": 0.12920273768443769,
+      "r2": 0.74354264850302,
+      "mape": 94.4942641982722
+    },
+    "test_metrics": {
+      "mse": 0.14205438824112077,
+      "rmse": 0.376901032422466,
+      "mae": 0.11288354843156811,
+      "r2": 0.9193042149768751,
+      "mape": 70.8194947388892
+    },
+    "training_time": 0.5013570785522461,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 44545,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 68,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.1026590617092432,
+      "rmse": 0.32040452822836823,
+      "mae": 0.18669668118489666,
+      "r2": 0.2819671308578934,
+      "mape": 88.14274713703527
+    },
+    "val_metrics": {
+      "mse": 0.48468020639716364,
+      "rmse": 0.6961897775730147,
+      "mae": 0.25936340725306717,
+      "r2": 0.19824749068258152,
+      "mape": 92.82032940359115
+    },
+    "test_metrics": {
+      "mse": 1.5458038747536664,
+      "rmse": 1.2433036132633357,
+      "mae": 0.2734489751312846,
+      "r2": 0.12188663293312685,
+      "mape": 82.48644964282092
+    },
+    "training_time": 0.9214460849761963,
+    "final_epoch": 100,
+    "best_epoch": 100,
+    "n_params": 12033,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 69,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.051960891197962863,
+      "rmse": 0.22794931716932793,
+      "mae": 0.09732386443160648,
+      "r2": 0.9375199869185343,
+      "mape": 69.33236803362674
+    },
+    "val_metrics": {
+      "mse": 0.03188520419337108,
+      "rmse": 0.17856428588430298,
+      "mae": 0.08920455395198472,
+      "r2": 0.827856750544882,
+      "mape": 79.78041023285114
+    },
+    "test_metrics": {
+      "mse": 0.052995735594810564,
+      "rmse": 0.23020802678188823,
+      "mae": 0.11380377570259331,
+      "r2": 0.9757514742089569,
+      "mape": 81.61092726389282
+    },
+    "training_time": 1.252492904663086,
+    "final_epoch": 40,
+    "best_epoch": 30,
+    "n_params": 11777,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 70,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03824906320058839,
+      "rmse": 0.19557367716691423,
+      "mae": 0.0926300027469771,
+      "r2": 0.9540076793521151,
+      "mape": 66.04527247701117
+    },
+    "val_metrics": {
+      "mse": 0.035167494151860504,
+      "rmse": 0.1875299820078392,
+      "mae": 0.09329967686725965,
+      "r2": 0.8101361784675754,
+      "mape": 74.92701316291216
+    },
+    "test_metrics": {
+      "mse": 0.07799933731540723,
+      "rmse": 0.27928361447712474,
+      "mae": 0.11235006225933813,
+      "r2": 0.9643109219761046,
+      "mape": 71.6190626884494
+    },
+    "training_time": 0.931657075881958,
+    "final_epoch": 13,
+    "best_epoch": 3,
+    "n_params": 44289,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 71,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.36403732667454597,
+      "rmse": 0.6033550585472421,
+      "mae": 0.1538431795989455,
+      "r2": 0.5622658424754052,
+      "mape": 101.90628977075377
+    },
+    "val_metrics": {
+      "mse": 0.04317295944801782,
+      "rmse": 0.2077810372676434,
+      "mae": 0.11583727071258461,
+      "r2": 0.7669159186529243,
+      "mape": 115.9427904963126
+    },
+    "test_metrics": {
+      "mse": 1.3475258553645004,
+      "rmse": 1.1608298132648474,
+      "mae": 0.212103306105492,
+      "r2": 0.38343123100072296,
+      "mape": 102.05119447305155
+    },
+    "training_time": 143.41555881500244,
+    "final_epoch": 20,
+    "best_epoch": 10,
+    "n_params": 9601,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 72,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.35717782046273255,
+      "rmse": 0.5976435563634336,
+      "mae": 0.25004209177960657,
+      "r2": 0.4227886216215331,
+      "mape": 112.33340654396562
+    },
+    "val_metrics": {
+      "mse": 0.20963594781432457,
+      "rmse": 0.4578601836962072,
+      "mae": 0.26062611143758296,
+      "r2": 0.36613756801240716,
+      "mape": 105.20158023883526
+    },
+    "test_metrics": {
+      "mse": 0.8786591482539775,
+      "rmse": 0.9373682031379011,
+      "mae": 0.2839233404152351,
+      "r2": 0.4692648889709887,
+      "mape": 106.66858859167266
+    },
+    "training_time": 0.4863259792327881,
+    "final_epoch": 50,
+    "best_epoch": 50,
+    "n_params": 9985,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 73,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03235706583894238,
+      "rmse": 0.17988069890608713,
+      "mae": 0.10776537539707436,
+      "r2": 0.9477098926551979,
+      "mape": 79.69311534475334
+    },
+    "val_metrics": {
+      "mse": 0.07676770364040483,
+      "rmse": 0.2770698533590488,
+      "mae": 0.13116458418629454,
+      "r2": 0.7678825419259282,
+      "mape": 63.54652399731264
+    },
+    "test_metrics": {
+      "mse": 0.07762413396486437,
+      "rmse": 0.2786110801186205,
+      "mae": 0.13057213841381582,
+      "r2": 0.9531128157713498,
+      "mape": 73.02879782291083
+    },
+    "training_time": 0.344480037689209,
+    "final_epoch": 28,
+    "best_epoch": 18,
+    "n_params": 45825,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 74,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03245966150596992,
+      "rmse": 0.18016565018329636,
+      "mae": 0.09151267508783612,
+      "r2": 0.7729659370107543,
+      "mape": 75.20542811529558
+    },
+    "val_metrics": {
+      "mse": 0.13121077436667558,
+      "rmse": 0.36223027809209374,
+      "mae": 0.1388872709206657,
+      "r2": 0.7829526227614081,
+      "mape": 108.88150330244369
+    },
+    "test_metrics": {
+      "mse": 0.612862739965655,
+      "rmse": 0.7828555038866719,
+      "mae": 0.15604354049306574,
+      "r2": 0.6518555989343535,
+      "mape": 79.76328297376492
+    },
+    "training_time": 1.7626862525939941,
+    "final_epoch": 20,
+    "best_epoch": 10,
+    "n_params": 35585,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 75,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.023211447781804413,
+      "rmse": 0.15235303666748626,
+      "mae": 0.08081574830879669,
+      "r2": 0.8376511321044873,
+      "mape": 64.93799264520615
+    },
+    "val_metrics": {
+      "mse": 0.12692317000771924,
+      "rmse": 0.3562627822376613,
+      "mae": 0.12567786453050667,
+      "r2": 0.7900451293428233,
+      "mape": 83.11777468633223
+    },
+    "test_metrics": {
+      "mse": 0.12253328068454956,
+      "rmse": 0.3500475406063433,
+      "mae": 0.11522342933076711,
+      "r2": 0.9303934260762501,
+      "mape": 65.37512044308585
+    },
+    "training_time": 2.758840799331665,
+    "final_epoch": 62,
+    "best_epoch": 52,
+    "n_params": 36353,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 76,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.04093952050740698,
+      "rmse": 0.202335168735954,
+      "mae": 0.13719673881097164,
+      "r2": 0.7136548797368485,
+      "mape": 102.57402862113156
+    },
+    "val_metrics": {
+      "mse": 0.2778140434682413,
+      "rmse": 0.5270806802267005,
+      "mae": 0.21997552461030637,
+      "r2": 0.5404431550238271,
+      "mape": 134.1338132990332
+    },
+    "test_metrics": {
+      "mse": 1.4054559963716011,
+      "rmse": 1.1855192939685129,
+      "mae": 0.28213646402726905,
+      "r2": 0.20161301353002292,
+      "mape": 127.68809236322637
+    },
+    "training_time": 1.5815539360046387,
+    "final_epoch": 35,
+    "best_epoch": 25,
+    "n_params": 169985,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 77,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.003,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.11504038580495592,
+      "rmse": 0.3391760395501957,
+      "mae": 0.19609197879857204,
+      "r2": 0.8616704863162106,
+      "mape": 140.7535477611101
+    },
+    "val_metrics": {
+      "mse": 0.10361054840885475,
+      "rmse": 0.32188592452739334,
+      "mae": 0.2101672641128709,
+      "r2": 0.4406227925416538,
+      "mape": 150.50898300482743
+    },
+    "test_metrics": {
+      "mse": 0.6806783563161652,
+      "rmse": 0.8250323365275843,
+      "mae": 0.2487093498087009,
+      "r2": 0.6885514184625525,
+      "mape": 120.1587191777304
+    },
+    "training_time": 0.8200881481170654,
+    "final_epoch": 11,
+    "best_epoch": 1,
+    "n_params": 12033,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 78,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.07431661757212371,
+      "rmse": 0.27261074368433047,
+      "mae": 0.14149944868699235,
+      "r2": 0.8799018449419463,
+      "mape": 117.51838361349698
+    },
+    "val_metrics": {
+      "mse": 0.060160679539173444,
+      "rmse": 0.24527674072193115,
+      "mae": 0.1322009426016417,
+      "r2": 0.8180961088004726,
+      "mape": 86.14950268274532
+    },
+    "test_metrics": {
+      "mse": 0.11089091297557825,
+      "rmse": 0.3330028723233153,
+      "mae": 0.1528149333672253,
+      "r2": 0.9330187352773225,
+      "mape": 110.5446675109152
+    },
+    "training_time": 1.6853840351104736,
+    "final_epoch": 35,
+    "best_epoch": 25,
+    "n_params": 2817,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 79,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03544389332726704,
+      "rmse": 0.18826548628802633,
+      "mae": 0.10070053981820115,
+      "r2": 0.9427214755495553,
+      "mape": 88.2928347048597
+    },
+    "val_metrics": {
+      "mse": 0.07673373235332275,
+      "rmse": 0.27700854202230435,
+      "mae": 0.11514719537529734,
+      "r2": 0.7679852586730896,
+      "mape": 58.94838237810036
+    },
+    "test_metrics": {
+      "mse": 0.08401921375094723,
+      "rmse": 0.28986067989802833,
+      "mae": 0.12255951807851369,
+      "r2": 0.9492500057305613,
+      "mape": 76.70614489908226
+    },
+    "training_time": 0.28757405281066895,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 169473,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 80,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "optimizer": "SGD",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.028877517902938268,
+      "rmse": 0.169933863320229,
+      "mae": 0.0908304320370878,
+      "r2": 0.798020684308647,
+      "mape": 67.82723200723365
+    },
+    "val_metrics": {
+      "mse": 0.11096593543461888,
+      "rmse": 0.333115498640665,
+      "mae": 0.126545336903245,
+      "r2": 0.8164414060875481,
+      "mape": 84.09261102492151
+    },
+    "test_metrics": {
+      "mse": 0.18483595903545308,
+      "rmse": 0.42992552731310696,
+      "mae": 0.12946750234175003,
+      "r2": 0.8950016046702426,
+      "mape": 66.41319377507847
+    },
+    "training_time": 1.2184779644012451,
+    "final_epoch": 25,
+    "best_epoch": 15,
+    "n_params": 169985,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 81,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03160514969069398,
+      "rmse": 0.1777783723929713,
+      "mae": 0.10219052540626013,
+      "r2": 0.9489250144558551,
+      "mape": 75.33126461168554
+    },
+    "val_metrics": {
+      "mse": 0.07011247519680182,
+      "rmse": 0.2647876039334202,
+      "mae": 0.1250158315779045,
+      "r2": 0.7880055185941833,
+      "mape": 65.78451430879865
+    },
+    "test_metrics": {
+      "mse": 0.09683875155884486,
+      "rmse": 0.31118925360436994,
+      "mae": 0.12701411083107397,
+      "r2": 0.9415066403592052,
+      "mape": 71.91698398470075
+    },
+    "training_time": 1.4447698593139648,
+    "final_epoch": 19,
+    "best_epoch": 9,
+    "n_params": 35585,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 82,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.44781984632688876,
+      "rmse": 0.6691934296800057,
+      "mae": 0.16568814367555956,
+      "r2": 0.4615221330587784,
+      "mape": 114.00255000509256
+    },
+    "val_metrics": {
+      "mse": 0.036455531070672446,
+      "rmse": 0.19093331576933462,
+      "mae": 0.11631470385712277,
+      "r2": 0.8031822678299717,
+      "mape": 117.33655675142107
+    },
+    "test_metrics": {
+      "mse": 1.5462412110637762,
+      "rmse": 1.2434794775402513,
+      "mae": 0.22830912102915507,
+      "r2": 0.29250779397946125,
+      "mape": 110.03978441938702
+    },
+    "training_time": 1.068079948425293,
+    "final_epoch": 39,
+    "best_epoch": 29,
+    "n_params": 46081,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 83,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03441087323348149,
+      "rmse": 0.18550167986700686,
+      "mae": 0.10098705850878255,
+      "r2": 0.9443908707865107,
+      "mape": 75.92137643803257
+    },
+    "val_metrics": {
+      "mse": 0.06455653479396548,
+      "rmse": 0.25407978037216084,
+      "mae": 0.122043452380054,
+      "r2": 0.8048046502910007,
+      "mape": 65.2143910738984
+    },
+    "test_metrics": {
+      "mse": 0.05691229243299514,
+      "rmse": 0.23856297372600624,
+      "mae": 0.11431474599310602,
+      "r2": 0.9656233570169233,
+      "mape": 73.43828715463727
+    },
+    "training_time": 0.33856797218322754,
+    "final_epoch": 22,
+    "best_epoch": 12,
+    "n_params": 46081,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 84,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.02385720580946659,
+      "rmse": 0.15445778002245983,
+      "mae": 0.08864955361659928,
+      "r2": 0.8331344778349687,
+      "mape": 66.7094620732796
+    },
+    "val_metrics": {
+      "mse": 0.13931396753444447,
+      "rmse": 0.3732478634023837,
+      "mae": 0.13294275672362096,
+      "r2": 0.7695484123769246,
+      "mape": 79.9960707202423
+    },
+    "test_metrics": {
+      "mse": 0.17723056782849717,
+      "rmse": 0.42098761006530483,
+      "mae": 0.12913447177019904,
+      "r2": 0.8993219429677934,
+      "mape": 69.5430609221216
+    },
+    "training_time": 0.2435457706451416,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 9857,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 85,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.01965296610450623,
+      "rmse": 0.14018903703395008,
+      "mae": 0.08480927276172656,
+      "r2": 0.862540379736389,
+      "mape": 80.4415470725164
+    },
+    "val_metrics": {
+      "mse": 0.18689500448732385,
+      "rmse": 0.432313548813039,
+      "mae": 0.15771063057708054,
+      "r2": 0.6908403998165027,
+      "mape": 119.10136729359073
+    },
+    "test_metrics": {
+      "mse": 0.2320601020149467,
+      "rmse": 0.4817261691199127,
+      "mae": 0.1437371412827324,
+      "r2": 0.8681753352606263,
+      "mape": 93.0006167907279
+    },
+    "training_time": 1.7915987968444824,
+    "final_epoch": 20,
+    "best_epoch": 10,
+    "n_params": 46593,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 86,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.5791235188775559,
+      "rmse": 0.7610016549768837,
+      "mae": 0.28931535270301917,
+      "r2": 0.30363694307320344,
+      "mape": 133.42856438586549
+    },
+    "val_metrics": {
+      "mse": 0.17761080388624534,
+      "rmse": 0.42143896816294213,
+      "mae": 0.2741193989608459,
+      "r2": 0.04110694308583429,
+      "mape": 138.87670457338038
+    },
+    "test_metrics": {
+      "mse": 1.6966966791905869,
+      "rmse": 1.3025730993654778,
+      "mae": 0.33716126788448,
+      "r2": 0.22366596626769186,
+      "mape": 121.35942889451611
+    },
+    "training_time": 1.2175660133361816,
+    "final_epoch": 16,
+    "best_epoch": 6,
+    "n_params": 11777,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 87,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.30038872741609957,
+      "rmse": 0.5480773005845978,
+      "mae": 0.1807941504954881,
+      "r2": 0.6387996590170393,
+      "mape": 120.18957397877963
+    },
+    "val_metrics": {
+      "mse": 0.043611529377005,
+      "rmse": 0.20883373620419907,
+      "mae": 0.1331673694967347,
+      "r2": 0.7645481479392322,
+      "mape": 113.63120773232784
+    },
+    "test_metrics": {
+      "mse": 1.1991264993305522,
+      "rmse": 1.0950463457454904,
+      "mae": 0.24138082764767918,
+      "r2": 0.4513322719387367,
+      "mape": 113.52624031204266
+    },
+    "training_time": 0.437485933303833,
+    "final_epoch": 25,
+    "best_epoch": 15,
+    "n_params": 43777,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 88,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.027363102990535796,
+      "rmse": 0.16541796453389154,
+      "mae": 0.08564181581093387,
+      "r2": 0.9670974266725972,
+      "mape": 76.80442136602068
+    },
+    "val_metrics": {
+      "mse": 0.04091071883578412,
+      "rmse": 0.2022639830414306,
+      "mae": 0.09676551132732683,
+      "r2": 0.7791294032421247,
+      "mape": 101.68467849326075
+    },
+    "test_metrics": {
+      "mse": 0.06707151833198946,
+      "rmse": 0.2589816949747404,
+      "mae": 0.1218151534719048,
+      "r2": 0.9693110129737132,
+      "mape": 88.39393043025984
+    },
+    "training_time": 2.702979803085327,
+    "final_epoch": 26,
+    "best_epoch": 16,
+    "n_params": 44033,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 89,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.035851961855446646,
+      "rmse": 0.1893461429642723,
+      "mae": 0.09584220171689897,
+      "r2": 0.9350835816005814,
+      "mape": 74.5898102029289
+    },
+    "val_metrics": {
+      "mse": 0.028581079871312757,
+      "rmse": 0.16905939746524817,
+      "mae": 0.09335609407535037,
+      "r2": 0.9820565032409714,
+      "mape": 51.745149738253524
+    },
+    "test_metrics": {
+      "mse": 0.05767983782084349,
+      "rmse": 0.2401662711973592,
+      "mae": 0.10970167326314754,
+      "r2": 0.9628421914712532,
+      "mape": 65.25351687354382
+    },
+    "training_time": 3.0500030517578125,
+    "final_epoch": 36,
+    "best_epoch": 26,
+    "n_params": 35841,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 90,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 32,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.026325152446624072,
+      "rmse": 0.16225027718504542,
+      "mae": 0.08987157209654388,
+      "r2": 0.8158728082340255,
+      "mape": 66.1178603738583
+    },
+    "val_metrics": {
+      "mse": 0.1584311151593863,
+      "rmse": 0.3980340628129536,
+      "mae": 0.14178621914531148,
+      "r2": 0.7379250432420006,
+      "mape": 91.15852383144076
+    },
+    "test_metrics": {
+      "mse": 0.2600780346809337,
+      "rmse": 0.5099784649187981,
+      "mae": 0.1370201484021511,
+      "r2": 0.8522593956039843,
+      "mape": 70.7414147636451
+    },
+    "training_time": 0.44331812858581543,
+    "final_epoch": 11,
+    "best_epoch": 1,
+    "n_params": 11777,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 91,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.0279895656406662,
+      "rmse": 0.16730082378956238,
+      "mae": 0.08869009465067612,
+      "r2": 0.9547679199600547,
+      "mape": 71.43020626657179
+    },
+    "val_metrics": {
+      "mse": 0.04753677373664728,
+      "rmse": 0.21802929559269618,
+      "mae": 0.10594183196499805,
+      "r2": 0.8562661827624954,
+      "mape": 56.86924012269103
+    },
+    "test_metrics": {
+      "mse": 0.0504517229849296,
+      "rmse": 0.22461460990979548,
+      "mae": 0.10257015350355415,
+      "r2": 0.9695257246758082,
+      "mape": 70.941772192339
+    },
+    "training_time": 3.895646095275879,
+    "final_epoch": 47,
+    "best_epoch": 37,
+    "n_params": 12033,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 92,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.025203867676409003,
+      "rmse": 0.15875726023211978,
+      "mae": 0.0908957233190142,
+      "r2": 0.9592697016205505,
+      "mape": 70.21995998051548
+    },
+    "val_metrics": {
+      "mse": 0.05591411132351191,
+      "rmse": 0.23646164873719355,
+      "mae": 0.11310256271654433,
+      "r2": 0.8309361779052452,
+      "mape": 56.58870870419751
+    },
+    "test_metrics": {
+      "mse": 0.06200693241538291,
+      "rmse": 0.249011912195748,
+      "mae": 0.11834261017191273,
+      "r2": 0.9625460495967725,
+      "mape": 75.06306902106668
+    },
+    "training_time": 0.277662992477417,
+    "final_epoch": 22,
+    "best_epoch": 12,
+    "n_params": 44033,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 93,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.043840943092617095,
+      "rmse": 0.20938228934801792,
+      "mae": 0.10428285770990536,
+      "r2": 0.9291515605333008,
+      "mape": 82.15105142097786
+    },
+    "val_metrics": {
+      "mse": 0.04915400283040362,
+      "rmse": 0.2217070202551187,
+      "mae": 0.1057049363955466,
+      "r2": 0.8513762734833987,
+      "mape": 57.29017082086282
+    },
+    "test_metrics": {
+      "mse": 0.04807711785875329,
+      "rmse": 0.21926494899721954,
+      "mae": 0.10239704871798798,
+      "r2": 0.9709600536961065,
+      "mape": 69.11245741781909
+    },
+    "training_time": 228.9660358428955,
+    "final_epoch": 68,
+    "best_epoch": 58,
+    "n_params": 2945,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 94,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 32,
+      "learning_rate": 0.0005,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.022578570453813254,
+      "rmse": 0.15026167326971057,
+      "mae": 0.08459301699198425,
+      "r2": 0.9635122702843731,
+      "mape": 67.69126928352142
+    },
+    "val_metrics": {
+      "mse": 0.04894718650431056,
+      "rmse": 0.22124011052318376,
+      "mae": 0.11152440591235972,
+      "r2": 0.852001610410576,
+      "mape": 57.78572949092534
+    },
+    "test_metrics": {
+      "mse": 0.06564806592572985,
+      "rmse": 0.2562187852709669,
+      "mae": 0.11229811757410235,
+      "r2": 0.9603467014175319,
+      "mape": 73.80828203395225
+    },
+    "training_time": 1.1039390563964844,
+    "final_epoch": 21,
+    "best_epoch": 11,
+    "n_params": 46593,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 95,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.03111270562010934,
+      "rmse": 0.17638794068787508,
+      "mae": 0.10299637814580559,
+      "r2": 0.782387010837355,
+      "mape": 84.76510419344245
+    },
+    "val_metrics": {
+      "mse": 0.23354942332716966,
+      "rmse": 0.4832695141710986,
+      "mae": 0.15188666915679824,
+      "r2": 0.6136651884464286,
+      "mape": 107.21948653186215
+    },
+    "test_metrics": {
+      "mse": 1.218060009667595,
+      "rmse": 1.103657559964863,
+      "mae": 0.18593311319403225,
+      "r2": 0.30806566483140263,
+      "mape": 80.9190081213556
+    },
+    "training_time": 0.18894314765930176,
+    "final_epoch": 15,
+    "best_epoch": 5,
+    "n_params": 2945,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 96,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03622802806838125,
+      "rmse": 0.19033661778118588,
+      "mae": 0.10741521845018874,
+      "r2": 0.9414542874185381,
+      "mape": 91.9923138691137
+    },
+    "val_metrics": {
+      "mse": 0.06371654983672874,
+      "rmse": 0.25242137357349265,
+      "mae": 0.12680050455862377,
+      "r2": 0.8073444575777674,
+      "mape": 72.9651302775289
+    },
+    "test_metrics": {
+      "mse": 0.07981068134659039,
+      "rmse": 0.282507842982439,
+      "mae": 0.13018301523445316,
+      "r2": 0.9517920789762949,
+      "mape": 87.40134838035286
+    },
+    "training_time": 0.2611660957336426,
+    "final_epoch": 25,
+    "best_epoch": 15,
+    "n_params": 45825,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 97,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03926060290514022,
+      "rmse": 0.1981428850732224,
+      "mae": 0.09396552079543989,
+      "r2": 0.9527913604531179,
+      "mape": 67.87283417297316
+    },
+    "val_metrics": {
+      "mse": 0.03205334896313154,
+      "rmse": 0.17903449098743945,
+      "mae": 0.10098572748115245,
+      "r2": 0.8269489631313247,
+      "mape": 89.4388717609309
+    },
+    "test_metrics": {
+      "mse": 0.05798851713332727,
+      "rmse": 0.24080805039144199,
+      "mae": 0.11097828173112279,
+      "r2": 0.9734669962118703,
+      "mape": 76.52480943702412
+    },
+    "training_time": 0.6211190223693848,
+    "final_epoch": 28,
+    "best_epoch": 18,
+    "n_params": 36097,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 98,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.036249813792670636,
+      "rmse": 0.19039383864156592,
+      "mae": 0.10275091315425837,
+      "r2": 0.7464563052686186,
+      "mape": 79.63292922533627
+    },
+    "val_metrics": {
+      "mse": 0.28936364089195366,
+      "rmse": 0.5379253116297407,
+      "mae": 0.15525651241888658,
+      "r2": 0.5213379417433006,
+      "mape": 100.4030069079556
+    },
+    "test_metrics": {
+      "mse": 1.3287119036502235,
+      "rmse": 1.1526976635918993,
+      "mae": 0.18695373736592336,
+      "r2": 0.24520846232057547,
+      "mape": 76.58074014133673
+    },
+    "training_time": 0.47794079780578613,
+    "final_epoch": 33,
+    "best_epoch": 23,
+    "n_params": 46593,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 99,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.19563456159076467,
+      "rmse": 0.44230595925305444,
+      "mae": 0.15936257218253627,
+      "r2": 0.7647605788590288,
+      "mape": 103.43927531017212
+    },
+    "val_metrics": {
+      "mse": 0.5351979665389087,
+      "rmse": 0.7315722565399188,
+      "mae": 0.18440073401326174,
+      "r2": -1.8894504329670618,
+      "mape": 121.25967610304575
+    },
+    "test_metrics": {
+      "mse": 1.8569312864087275,
+      "rmse": 1.3626926602901799,
+      "mae": 0.22804646430048134,
+      "r2": 0.15034963312998906,
+      "mape": 93.6387163014149
+    },
+    "training_time": 1.7231237888336182,
+    "final_epoch": 22,
+    "best_epoch": 12,
+    "n_params": 45825,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 100,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.36971119091691107,
+      "rmse": 0.6080388070813499,
+      "mae": 0.17632994632934065,
+      "r2": 0.33057146347310995,
+      "mape": 88.31613823168148
+    },
+    "val_metrics": {
+      "mse": 1.1880733336180538,
+      "rmse": 1.0899877676460656,
+      "mae": 0.24467565097537733,
+      "r2": 0.2541153060958622,
+      "mape": 73.19157022724376
+    },
+    "test_metrics": {
+      "mse": 1.1949606056667017,
+      "rmse": 1.0931425367566217,
+      "mae": 0.21325778142213941,
+      "r2": 0.23019691000737763,
+      "mape": 78.12578548598171
+    },
+    "training_time": 0.5965938568115234,
+    "final_epoch": 17,
+    "best_epoch": 7,
+    "n_params": 46337,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 101,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.4451796592342357,
+      "rmse": 0.667217849906787,
+      "mae": 0.150633372685271,
+      "r2": 0.19392224229509425,
+      "mape": 95.12273143214063
+    },
+    "val_metrics": {
+      "mse": 1.3997479964254957,
+      "rmse": 1.1831094608807318,
+      "mae": 0.21701988419714796,
+      "r2": 0.12122376934654233,
+      "mape": 68.87111115996356
+    },
+    "test_metrics": {
+      "mse": 1.385941407235255,
+      "rmse": 1.1772601272595853,
+      "mae": 0.19421118149690259,
+      "r2": 0.10716556447217074,
+      "mape": 84.13992796080079
+    },
+    "training_time": 2.0211150646209717,
+    "final_epoch": 22,
+    "best_epoch": 12,
+    "n_params": 44545,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 102,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.03239662819617945,
+      "rmse": 0.17999063363458515,
+      "mae": 0.09547932888338007,
+      "r2": 0.7734068137100618,
+      "mape": 77.45075901340232
+    },
+    "val_metrics": {
+      "mse": 0.20746813266998407,
+      "rmse": 0.4554866986751469,
+      "mae": 0.13344028436201474,
+      "r2": 0.6568085641292815,
+      "mape": 95.91826001329503
+    },
+    "test_metrics": {
+      "mse": 1.1654922433731827,
+      "rmse": 1.079579660503653,
+      "mae": 0.18051142293251546,
+      "r2": 0.3379274467908553,
+      "mape": 77.90115083841233
+    },
+    "training_time": 0.3681488037109375,
+    "final_epoch": 28,
+    "best_epoch": 18,
+    "n_params": 9729,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 103,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.04155353172695627,
+      "rmse": 0.20384683398806142,
+      "mae": 0.10788428447170269,
+      "r2": 0.9500342441012037,
+      "mape": 69.47717302573989
+    },
+    "val_metrics": {
+      "mse": 0.04621723083521612,
+      "rmse": 0.21498193141567995,
+      "mae": 0.11612234477876592,
+      "r2": 0.7504803717567088,
+      "mape": 84.93949589894699
+    },
+    "test_metrics": {
+      "mse": 0.09938614081668719,
+      "rmse": 0.31525567531241555,
+      "mae": 0.1438640025806724,
+      "r2": 0.9545252580831868,
+      "mape": 83.70020765117783
+    },
+    "training_time": 2.393059015274048,
+    "final_epoch": 30,
+    "best_epoch": 20,
+    "n_params": 43777,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 104,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.05509464772953788,
+      "rmse": 0.2347224908898546,
+      "mae": 0.10713633066297101,
+      "r2": 0.9109651951063386,
+      "mape": 80.42701678442263
+    },
+    "val_metrics": {
+      "mse": 0.10605644744050331,
+      "rmse": 0.32566308885181217,
+      "mae": 0.14583496448014951,
+      "r2": 0.6793240930122186,
+      "mape": 67.67992253947914
+    },
+    "test_metrics": {
+      "mse": 0.19220723859803254,
+      "rmse": 0.43841445984140687,
+      "mae": 0.1502599827883999,
+      "r2": 0.8839013622966114,
+      "mape": 86.20144863405935
+    },
+    "training_time": 1.1859040260314941,
+    "final_epoch": 27,
+    "best_epoch": 17,
+    "n_params": 11905,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 105,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.13374854230882324,
+      "rmse": 0.36571647803841606,
+      "mae": 0.2355371849452214,
+      "r2": 0.8391749933378768,
+      "mape": 182.05591037399628
+    },
+    "val_metrics": {
+      "mse": 0.10399248966143639,
+      "rmse": 0.32247866543608183,
+      "mae": 0.223135043135468,
+      "r2": 0.438560751228648,
+      "mape": 184.7445410090894
+    },
+    "test_metrics": {
+      "mse": 0.3814937630747812,
+      "rmse": 0.6176518137873321,
+      "mae": 0.26462316291769017,
+      "r2": 0.8254451749897634,
+      "mape": 174.27964193756586
+    },
+    "training_time": 4.015269994735718,
+    "final_epoch": 34,
+    "best_epoch": 24,
+    "n_params": 46081,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 106,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.031285318518808426,
+      "rmse": 0.17687656294378978,
+      "mae": 0.10332898139623016,
+      "r2": 0.9494418723932637,
+      "mape": 78.89003163876825
+    },
+    "val_metrics": {
+      "mse": 0.058466398056589736,
+      "rmse": 0.2417982590023959,
+      "mae": 0.12588158122891874,
+      "r2": 0.8232189963215253,
+      "mape": 69.22895037670948
+    },
+    "test_metrics": {
+      "mse": 0.055579447383717916,
+      "rmse": 0.23575293716880372,
+      "mae": 0.1197850939973596,
+      "r2": 0.9664284333273655,
+      "mape": 79.39785971609305
+    },
+    "training_time": 0.4797840118408203,
+    "final_epoch": 11,
+    "best_epoch": 1,
+    "n_params": 44033,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 107,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.026276928398822876,
+      "rmse": 0.1621015990014376,
+      "mae": 0.08708057268968884,
+      "r2": 0.8162101038495106,
+      "mape": 69.55252846536266
+    },
+    "val_metrics": {
+      "mse": 0.163319814163698,
+      "rmse": 0.4041284624518521,
+      "mae": 0.1298851411563026,
+      "r2": 0.7298382127045211,
+      "mape": 89.25039443547904
+    },
+    "test_metrics": {
+      "mse": 0.48397165219661875,
+      "rmse": 0.6956807113875005,
+      "mae": 0.14133269069491394,
+      "r2": 0.7250738052762262,
+      "mape": 66.23180682068713
+    },
+    "training_time": 0.6346738338470459,
+    "final_epoch": 30,
+    "best_epoch": 20,
+    "n_params": 171009,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 108,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03668376445388191,
+      "rmse": 0.19153006148874363,
+      "mae": 0.10281632942928681,
+      "r2": 0.940717802082155,
+      "mape": 79.26126966632063
+    },
+    "val_metrics": {
+      "mse": 0.05110983321817367,
+      "rmse": 0.22607483986099308,
+      "mae": 0.10973572814234113,
+      "r2": 0.8454625577343938,
+      "mape": 51.607543471414964
+    },
+    "test_metrics": {
+      "mse": 0.05666655257116408,
+      "rmse": 0.2380473746361511,
+      "mae": 0.10922199240709882,
+      "r2": 0.9657717908813089,
+      "mape": 66.86210140081702
+    },
+    "training_time": 0.19572091102600098,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 46593,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 109,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.003,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.029207981904613434,
+      "rmse": 0.1709034285923294,
+      "mae": 0.08926552200775285,
+      "r2": 0.9471137010139801,
+      "mape": 69.87719450463665
+    },
+    "val_metrics": {
+      "mse": 0.050039886686109765,
+      "rmse": 0.2236959693112725,
+      "mae": 0.10876572761384252,
+      "r2": 0.9685844429735633,
+      "mape": 58.06187346180539
+    },
+    "test_metrics": {
+      "mse": 0.10213429475130636,
+      "rmse": 0.31958456588406514,
+      "mae": 0.11463393830700619,
+      "r2": 0.9342042780984342,
+      "mape": 65.15858416552194
+    },
+    "training_time": 1.611058235168457,
+    "final_epoch": 19,
+    "best_epoch": 9,
+    "n_params": 36097,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 110,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.003,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.030319283026953307,
+      "rmse": 0.17412433209334446,
+      "mae": 0.08811201196783479,
+      "r2": 0.7879364819850607,
+      "mape": 66.38118756066253
+    },
+    "val_metrics": {
+      "mse": 0.11151040369532916,
+      "rmse": 0.33393173508268,
+      "mae": 0.12775064619280602,
+      "r2": 0.8155407528557748,
+      "mape": 87.63952626449583
+    },
+    "test_metrics": {
+      "mse": 0.1521710160351554,
+      "rmse": 0.3900910355739483,
+      "mae": 0.12158466683952182,
+      "r2": 0.9135573370962657,
+      "mape": 67.6207945855131
+    },
+    "training_time": 0.5115180015563965,
+    "final_epoch": 56,
+    "best_epoch": 46,
+    "n_params": 44033,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 111,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.04842337193213585,
+      "rmse": 0.2200531116165728,
+      "mae": 0.10874353254261716,
+      "r2": 0.9217462013109584,
+      "mape": 83.02013660416911
+    },
+    "val_metrics": {
+      "mse": 0.051381325656445515,
+      "rmse": 0.2266744927345058,
+      "mae": 0.10438694912970925,
+      "r2": 0.8446416638992312,
+      "mape": 52.71834587387995
+    },
+    "test_metrics": {
+      "mse": 0.05877033840050771,
+      "rmse": 0.24242594415719557,
+      "mae": 0.10718445331175863,
+      "r2": 0.9645010444172942,
+      "mape": 74.25934971827581
+    },
+    "training_time": 0.48903894424438477,
+    "final_epoch": 48,
+    "best_epoch": 38,
+    "n_params": 46593,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 112,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.17689926413050305,
+      "rmse": 0.4205939420991499,
+      "mae": 0.13639967692315408,
+      "r2": 0.6796920991061359,
+      "mape": 70.56203069165214
+    },
+    "val_metrics": {
+      "mse": 0.4176604543050621,
+      "rmse": 0.646266550507654,
+      "mae": 0.17638308371828154,
+      "r2": 0.7377884585907681,
+      "mape": 59.3219762921639
+    },
+    "test_metrics": {
+      "mse": 0.4891726295815513,
+      "rmse": 0.6994087714502523,
+      "mae": 0.17007272305994034,
+      "r2": 0.6848711162477212,
+      "mape": 71.41760280031211
+    },
+    "training_time": 76.68212676048279,
+    "final_epoch": 20,
+    "best_epoch": 10,
+    "n_params": 46081,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 113,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.025550391311641885,
+      "rmse": 0.15984489767159252,
+      "mae": 0.08695239907686042,
+      "r2": 0.9537364259355465,
+      "mape": 66.87001018217553
+    },
+    "val_metrics": {
+      "mse": 0.02935624479231174,
+      "rmse": 0.1713366417095647,
+      "mae": 0.09508937978129271,
+      "r2": 0.9815698467076884,
+      "mape": 56.51705238084504
+    },
+    "test_metrics": {
+      "mse": 0.05648133056346983,
+      "rmse": 0.2376580117805201,
+      "mae": 0.10723014259690854,
+      "r2": 0.963614279342376,
+      "mape": 65.50065760701496
+    },
+    "training_time": 0.40543293952941895,
+    "final_epoch": 19,
+    "best_epoch": 9,
+    "n_params": 36353,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 114,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.4977671287823367,
+      "rmse": 0.7055261361440387,
+      "mae": 0.15956803444918932,
+      "r2": 0.4014633698379815,
+      "mape": 102.05878907344737
+    },
+    "val_metrics": {
+      "mse": 0.030870610415247104,
+      "rmse": 0.1757003426725375,
+      "mae": 0.11020122146702462,
+      "r2": 0.8333343842706687,
+      "mape": 105.56092514648789
+    },
+    "test_metrics": {
+      "mse": 1.6446853750582078,
+      "rmse": 1.2824528744005401,
+      "mae": 0.2073104373630362,
+      "r2": 0.2474640593694184,
+      "mape": 91.4870340198631
+    },
+    "training_time": 2.51108717918396,
+    "final_epoch": 197,
+    "best_epoch": 187,
+    "n_params": 12033,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 115,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.3457049603322458,
+      "rmse": 0.5879668020664481,
+      "mae": 0.13874525711155958,
+      "r2": 0.44132914970158665,
+      "mape": 90.92187451021546
+    },
+    "val_metrics": {
+      "mse": 0.09825120328461977,
+      "rmse": 0.31345047979644214,
+      "mae": 0.13592822490065765,
+      "r2": 0.7029242965769587,
+      "mape": 64.4869668994793
+    },
+    "test_metrics": {
+      "mse": 1.155184216835218,
+      "rmse": 1.0747949650213375,
+      "mae": 0.1819582749909951,
+      "r2": 0.30223588430244797,
+      "mape": 78.60609556183171
+    },
+    "training_time": 3.363036870956421,
+    "final_epoch": 200,
+    "best_epoch": 200,
+    "n_params": 11649,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 116,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 100,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.029443761745331174,
+      "rmse": 0.17159184638359473,
+      "mae": 0.09149711337721898,
+      "r2": 0.7940601796632902,
+      "mape": 68.39062952152865
+    },
+    "val_metrics": {
+      "mse": 0.11152451395525187,
+      "rmse": 0.3339528618761215,
+      "mae": 0.12720625400145932,
+      "r2": 0.8155174118235832,
+      "mape": 83.931513558166
+    },
+    "test_metrics": {
+      "mse": 0.18697841184513647,
+      "rmse": 0.43241000433053867,
+      "mae": 0.1294212772348861,
+      "r2": 0.893784557358343,
+      "mape": 66.30629866502234
+    },
+    "training_time": 1.9570960998535156,
+    "final_epoch": 41,
+    "best_epoch": 31,
+    "n_params": 169985,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 117,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.034312008040375055,
+      "rmse": 0.18523500759946823,
+      "mae": 0.09659601390598425,
+      "r2": 0.7600099867556138,
+      "mape": 74.14911197983383
+    },
+    "val_metrics": {
+      "mse": 0.2177574061586341,
+      "rmse": 0.4666448394214106,
+      "mae": 0.15618725325975455,
+      "r2": 0.6397881644313032,
+      "mape": 108.57677557215335
+    },
+    "test_metrics": {
+      "mse": 1.1684622645773155,
+      "rmse": 1.0809543304771554,
+      "mae": 0.18046059252762126,
+      "r2": 0.3362402888257242,
+      "mape": 77.95012699449516
+    },
+    "training_time": 1.766050100326538,
+    "final_epoch": 100,
+    "best_epoch": 97,
+    "n_params": 2753,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 118,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03307726534166679,
+      "rmse": 0.18187156276248023,
+      "mae": 0.09983450073073859,
+      "r2": 0.960226471802172,
+      "mape": 70.70388082055022
+    },
+    "val_metrics": {
+      "mse": 0.03543762033549528,
+      "rmse": 0.1882488255886216,
+      "mae": 0.09945598901803691,
+      "r2": 0.8086778092900786,
+      "mape": 71.37545438188783
+    },
+    "test_metrics": {
+      "mse": 0.06095552641079296,
+      "rmse": 0.24689173013852236,
+      "mae": 0.11785721327986147,
+      "r2": 0.9721094228113052,
+      "mape": 72.39206664256731
+    },
+    "training_time": 0.8122069835662842,
+    "final_epoch": 30,
+    "best_epoch": 20,
+    "n_params": 2945,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 119,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.18599675856918124,
+      "rmse": 0.43127341509671246,
+      "mae": 0.13548954420296613,
+      "r2": 0.6632194508937788,
+      "mape": 98.17924265438471
+    },
+    "val_metrics": {
+      "mse": 0.5903614004571013,
+      "rmse": 0.768349790432132,
+      "mae": 0.17075225004938466,
+      "r2": 0.6293650231742969,
+      "mape": 80.50842847542258
+    },
+    "test_metrics": {
+      "mse": 0.8175429975667602,
+      "rmse": 0.9041808433973594,
+      "mae": 0.18103494403810025,
+      "r2": 0.47333232347220966,
+      "mape": 90.73012020941331
+    },
+    "training_time": 2.3726420402526855,
+    "final_epoch": 50,
+    "best_epoch": 50,
+    "n_params": 44033,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 120,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.036597301027376516,
+      "rmse": 0.19130421068909204,
+      "mae": 0.09689772389394789,
+      "r2": 0.9559938293162595,
+      "mape": 64.03557813934702
+    },
+    "val_metrics": {
+      "mse": 0.031519355802526676,
+      "rmse": 0.1775369139151818,
+      "mae": 0.09651919963087605,
+      "r2": 0.8298319090047728,
+      "mape": 74.62760768615885
+    },
+    "test_metrics": {
+      "mse": 0.09996769407525069,
+      "rmse": 0.3161766817386296,
+      "mae": 0.1297220127991085,
+      "r2": 0.9542591648017017,
+      "mape": 74.09889134876266
+    },
+    "training_time": 4.600198030471802,
+    "final_epoch": 74,
+    "best_epoch": 64,
+    "n_params": 9729,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 121,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 4.548650054160034,
+      "rmse": 2.1327564451104197,
+      "mae": 1.0500049822882824,
+      "r2": -6.350771568406908,
+      "mape": 776.344310577369
+    },
+    "val_metrics": {
+      "mse": 2.3223531781108226,
+      "rmse": 1.5239268939522075,
+      "mae": 0.9398943564287635,
+      "r2": -6.02194661153842,
+      "mape": 506.15729374559635
+    },
+    "test_metrics": {
+      "mse": 11.970385276642372,
+      "rmse": 3.4598244574894794,
+      "mae": 1.2025972925690456,
+      "r2": -6.230453096042266,
+      "mape": 728.319999989536
+    },
+    "training_time": 1.156709909439087,
+    "final_epoch": 14,
+    "best_epoch": 4,
+    "n_params": 44033,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 122,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.1267011984721152,
+      "rmse": 0.3559511180936439,
+      "mae": 0.12870202733665054,
+      "r2": 0.7952465992497876,
+      "mape": 103.61885097654007
+    },
+    "val_metrics": {
+      "mse": 0.06347756829996347,
+      "rmse": 0.251947550692527,
+      "mae": 0.12228907322093895,
+      "r2": 0.8080670503376138,
+      "mape": 70.13058340312949
+    },
+    "test_metrics": {
+      "mse": 0.6003804932916539,
+      "rmse": 0.7748422376791638,
+      "mae": 0.17765068718045127,
+      "r2": 0.6373531096785504,
+      "mape": 93.76115500808118
+    },
+    "training_time": 19.030479907989502,
+    "final_epoch": 32,
+    "best_epoch": 22,
+    "n_params": 45825,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 123,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.025500941062050673,
+      "rmse": 0.15969014077910593,
+      "mae": 0.08347651337621104,
+      "r2": 0.8216376268032911,
+      "mape": 76.3175447590755
+    },
+    "val_metrics": {
+      "mse": 0.1333105652947315,
+      "rmse": 0.3651171939182425,
+      "mae": 0.13622434359526217,
+      "r2": 0.7794791723844574,
+      "mape": 105.04485511311783
+    },
+    "test_metrics": {
+      "mse": 0.1862669818532119,
+      "rmse": 0.4315865867392219,
+      "mae": 0.12920582533311775,
+      "r2": 0.8941886941287601,
+      "mape": 81.39108194294049
+    },
+    "training_time": 1.7224009037017822,
+    "final_epoch": 26,
+    "best_epoch": 16,
+    "n_params": 11777,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 124,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.07045167924804696,
+      "rmse": 0.26542735210985124,
+      "mae": 0.10365818671896251,
+      "r2": 0.9152858671292041,
+      "mape": 76.70070204942137
+    },
+    "val_metrics": {
+      "mse": 0.04170254406807558,
+      "rmse": 0.20421200764909878,
+      "mae": 0.0986532763529316,
+      "r2": 0.7748544621860614,
+      "mape": 89.82349599939685
+    },
+    "test_metrics": {
+      "mse": 0.04807822845568715,
+      "rmse": 0.21926748152812617,
+      "mae": 0.10469827070239886,
+      "r2": 0.9780015099401781,
+      "mape": 75.55996091979537
+    },
+    "training_time": 0.8583581447601318,
+    "final_epoch": 54,
+    "best_epoch": 44,
+    "n_params": 11905,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 125,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.05213776500693621,
+      "rmse": 0.22833695497430154,
+      "mae": 0.11128669785677817,
+      "r2": 0.9055952089526547,
+      "mape": 89.06208568003753
+    },
+    "val_metrics": {
+      "mse": 0.06495286189394874,
+      "rmse": 0.2548585134813996,
+      "mae": 0.11693382372779573,
+      "r2": 0.9592219233097098,
+      "mape": 56.12251607113406
+    },
+    "test_metrics": {
+      "mse": 0.07166780213843776,
+      "rmse": 0.267708427469958,
+      "mae": 0.11956067281292923,
+      "r2": 0.9538310340294706,
+      "mape": 75.73408797788288
+    },
+    "training_time": 1.5280570983886719,
+    "final_epoch": 17,
+    "best_epoch": 7,
+    "n_params": 12033,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 126,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.021884450011364978,
+      "rmse": 0.1479339379972188,
+      "mae": 0.08060437356836571,
+      "r2": 0.9603742713130466,
+      "mape": 68.15125705138463
+    },
+    "val_metrics": {
+      "mse": 0.03207154188246704,
+      "rmse": 0.1790852922003006,
+      "mae": 0.09671218522523452,
+      "r2": 0.9798651551860114,
+      "mape": 58.282346656953855
+    },
+    "test_metrics": {
+      "mse": 0.056148573365357474,
+      "rmse": 0.23695690191542737,
+      "mae": 0.1121883200244101,
+      "r2": 0.9638286441658768,
+      "mape": 73.51228997812849
+    },
+    "training_time": 0.6918079853057861,
+    "final_epoch": 49,
+    "best_epoch": 39,
+    "n_params": 11777,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 127,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "optimizer": "RMSprop",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.02317651020020468,
+      "rmse": 0.15223833354383737,
+      "mae": 0.08111693057715383,
+      "r2": 0.8378954975948714,
+      "mape": 66.14399525151168
+    },
+    "val_metrics": {
+      "mse": 0.12483525344822932,
+      "rmse": 0.3533203269672286,
+      "mae": 0.12797102774593627,
+      "r2": 0.7934989372737473,
+      "mape": 93.73234659593619
+    },
+    "test_metrics": {
+      "mse": 0.17205521352208675,
+      "rmse": 0.41479538753714074,
+      "mae": 0.12504454389244088,
+      "r2": 0.9022618681872786,
+      "mape": 73.51177280193774
+    },
+    "training_time": 0.7773540019989014,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 44033,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 128,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.022568782350362,
+      "rmse": 0.15022909954586694,
+      "mae": 0.08201625923528545,
+      "r2": 0.8421461556898773,
+      "mape": 64.20925470254025
+    },
+    "val_metrics": {
+      "mse": 0.14501150123384074,
+      "rmse": 0.3808037568536329,
+      "mae": 0.12980430381253427,
+      "r2": 0.7601236166453895,
+      "mape": 83.81534831893018
+    },
+    "test_metrics": {
+      "mse": 0.12640925175953394,
+      "rmse": 0.35554078775793635,
+      "mae": 0.11675426522849655,
+      "r2": 0.9281916318726674,
+      "mape": 68.64197963359085
+    },
+    "training_time": 0.17750000953674316,
+    "final_epoch": 17,
+    "best_epoch": 7,
+    "n_params": 9985,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 129,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.2014961640994071,
+      "rmse": 0.44888324105429367,
+      "mae": 0.13879217384501494,
+      "r2": 0.6743754176361918,
+      "mape": 106.77901780399976
+    },
+    "val_metrics": {
+      "mse": 0.054329024382559175,
+      "rmse": 0.23308587340840536,
+      "mae": 0.12863498294313958,
+      "r2": 0.8357289010702339,
+      "mape": 76.04088084269121
+    },
+    "test_metrics": {
+      "mse": 0.8142181529904812,
+      "rmse": 0.9023403753520515,
+      "mae": 0.18212566772914904,
+      "r2": 0.5081890825492997,
+      "mape": 98.42098630878304
+    },
+    "training_time": 0.674156904220581,
+    "final_epoch": 50,
+    "best_epoch": 50,
+    "n_params": 9857,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 130,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03124567063117109,
+      "rmse": 0.1767644495682633,
+      "mae": 0.08458960348120965,
+      "r2": 0.9624288601529746,
+      "mape": 61.408340923772776
+    },
+    "val_metrics": {
+      "mse": 0.0335627238497932,
+      "rmse": 0.18320132054598623,
+      "mae": 0.09630126213169497,
+      "r2": 0.8188000832916307,
+      "mape": 81.7779374122576
+    },
+    "test_metrics": {
+      "mse": 0.05804900642425954,
+      "rmse": 0.240933614143522,
+      "mae": 0.11357920730918658,
+      "r2": 0.9734393189636013,
+      "mape": 75.74303460102904
+    },
+    "training_time": 23.91261100769043,
+    "final_epoch": 28,
+    "best_epoch": 18,
+    "n_params": 9729,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 131,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 16,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.02177861348017846,
+      "rmse": 0.14757578893632403,
+      "mae": 0.08514361244087418,
+      "r2": 0.8476728691773976,
+      "mape": 69.59141059840296
+    },
+    "val_metrics": {
+      "mse": 0.24726712528046102,
+      "rmse": 0.4972596155736569,
+      "mae": 0.16030463849057852,
+      "r2": 0.5909735212028369,
+      "mape": 110.84902861057277
+    },
+    "test_metrics": {
+      "mse": 1.2198860650622894,
+      "rmse": 1.1044845245915804,
+      "mae": 0.1828525072624356,
+      "r2": 0.30702835105746673,
+      "mape": 75.50966855649801
+    },
+    "training_time": 2.249607801437378,
+    "final_epoch": 30,
+    "best_epoch": 20,
+    "n_params": 171009,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 132,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.0005,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.029339337934718022,
+      "rmse": 0.1712872964779292,
+      "mae": 0.08900278075677781,
+      "r2": 0.7947905557946606,
+      "mape": 70.62539451075268
+    },
+    "val_metrics": {
+      "mse": 0.14878252814682744,
+      "rmse": 0.38572338294019387,
+      "mae": 0.1292684288144538,
+      "r2": 0.7538856266258155,
+      "mape": 82.76680382360749
+    },
+    "test_metrics": {
+      "mse": 0.5274255954239316,
+      "rmse": 0.726240728287757,
+      "mae": 0.14254023683166556,
+      "r2": 0.7003892453376317,
+      "mape": 64.12880721948494
+    },
+    "training_time": 0.9073150157928467,
+    "final_epoch": 69,
+    "best_epoch": 59,
+    "n_params": 36097,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 133,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.038697879117028974,
+      "rmse": 0.1967177651281881,
+      "mae": 0.10679629754588835,
+      "r2": 0.9299305370774422,
+      "mape": 78.96662767874861
+    },
+    "val_metrics": {
+      "mse": 0.03995815756312433,
+      "rmse": 0.1998953665374071,
+      "mae": 0.10431788875006216,
+      "r2": 0.9749138565107077,
+      "mape": 49.643373451665624
+    },
+    "test_metrics": {
+      "mse": 0.09681092636863013,
+      "rmse": 0.31114454256603974,
+      "mae": 0.12763444008672278,
+      "r2": 0.9376336341882668,
+      "mape": 67.68550047376371
+    },
+    "training_time": 169.95875215530396,
+    "final_epoch": 105,
+    "best_epoch": 95,
+    "n_params": 9601,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 134,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.05799954618838984,
+      "rmse": 0.2408309493989297,
+      "mae": 0.11784742329698793,
+      "r2": 0.9062707814349881,
+      "mape": 86.60253333497553
+    },
+    "val_metrics": {
+      "mse": 0.1045289207630315,
+      "rmse": 0.32330932674921625,
+      "mae": 0.14909559838577693,
+      "r2": 0.6839427749930675,
+      "mape": 82.88349768516046
+    },
+    "test_metrics": {
+      "mse": 0.12136960711923747,
+      "rmse": 0.34838141040996645,
+      "mae": 0.14489007203272541,
+      "r2": 0.9266893060432159,
+      "mape": 91.55244255535911
+    },
+    "training_time": 3.4235849380493164,
+    "final_epoch": 12,
+    "best_epoch": 2,
+    "n_params": 44033,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 135,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.0701683419565706,
+      "rmse": 0.2648930764602401,
+      "mae": 0.11451911378590575,
+      "r2": 0.8729476098626885,
+      "mape": 91.65700086736867
+    },
+    "val_metrics": {
+      "mse": 0.1661941520998211,
+      "rmse": 0.40766916991578,
+      "mae": 0.1300888088677787,
+      "r2": 0.8956615970075426,
+      "mape": 58.98911630347594
+    },
+    "test_metrics": {
+      "mse": 0.2143517957026625,
+      "rmse": 0.46298142047242297,
+      "mae": 0.14131362277959855,
+      "r2": 0.8619128748722942,
+      "mape": 84.43055979109604
+    },
+    "training_time": 2.103381872177124,
+    "final_epoch": 50,
+    "best_epoch": 50,
+    "n_params": 9601,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 136,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "SGD",
+      "activation": "LeakyReLU"
+    },
+    "train_metrics": {
+      "mse": 0.0315831589377026,
+      "rmse": 0.17771651284476242,
+      "mae": 0.0962723541450451,
+      "r2": 0.7790964981460773,
+      "mape": 69.40704805873345
+    },
+    "val_metrics": {
+      "mse": 0.11276551581948484,
+      "rmse": 0.335805770974063,
+      "mae": 0.13510550730315835,
+      "r2": 0.8134645605918144,
+      "mape": 79.99379289200297
+    },
+    "test_metrics": {
+      "mse": 0.13301734419229055,
+      "rmse": 0.3647154290570808,
+      "mae": 0.12837285369660537,
+      "r2": 0.9244378217090451,
+      "mape": 69.18337201978241
+    },
+    "training_time": 0.37247419357299805,
+    "final_epoch": 30,
+    "best_epoch": 20,
+    "n_params": 9729,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 137,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 128,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.047098692052056454,
+      "rmse": 0.2170223307681872,
+      "mae": 0.12843263164382102,
+      "r2": 0.9147193558990085,
+      "mape": 83.40584285061949
+    },
+    "val_metrics": {
+      "mse": 0.1788213828424006,
+      "rmse": 0.42287277382494204,
+      "mae": 0.178092615234916,
+      "r2": 0.8877340912965915,
+      "mape": 83.94200360759251
+    },
+    "test_metrics": {
+      "mse": 0.5032816711474885,
+      "rmse": 0.7094234780069577,
+      "mae": 0.187290858978888,
+      "r2": 0.675781959883246,
+      "mape": 87.31066166667551
+    },
+    "training_time": 0.9711711406707764,
+    "final_epoch": 56,
+    "best_epoch": 46,
+    "n_params": 171009,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 138,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.0005,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.08825285247576657,
+      "rmse": 0.29707381654357656,
+      "mae": 0.23313987110495116,
+      "r2": 0.8402023543548798,
+      "mape": 188.01105378523272
+    },
+    "val_metrics": {
+      "mse": 0.1983632492372686,
+      "rmse": 0.4453798931667982,
+      "mae": 0.2739215527041076,
+      "r2": 0.875465505998188,
+      "mape": 168.61235329968267
+    },
+    "test_metrics": {
+      "mse": 0.3905673303104938,
+      "rmse": 0.6249538625454633,
+      "mae": 0.2753211215407588,
+      "r2": 0.7483934313002387,
+      "mape": 166.6636627264156
+    },
+    "training_time": 2.1591548919677734,
+    "final_epoch": 113,
+    "best_epoch": 103,
+    "n_params": 36097,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 139,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "optimizer": "Adam",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.0664661318008024,
+      "rmse": 0.25781026317973144,
+      "mae": 0.09535719300952125,
+      "r2": 0.8796511265194182,
+      "mape": 74.8660279140161
+    },
+    "val_metrics": {
+      "mse": 0.16388098021608574,
+      "rmse": 0.40482215875132843,
+      "mae": 0.1230558441190321,
+      "r2": 0.8971138301766799,
+      "mape": 64.11220268077724
+    },
+    "test_metrics": {
+      "mse": 0.2717481257792453,
+      "rmse": 0.5212946631025924,
+      "mae": 0.1273097504618239,
+      "r2": 0.8249377042786674,
+      "mape": 72.5909038491969
+    },
+    "training_time": 430.58839225769043,
+    "final_epoch": 21,
+    "best_epoch": 11,
+    "n_params": 170497,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 140,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "optimizer": "SGD",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.09293999043041011,
+      "rmse": 0.30486060819727123,
+      "mae": 0.17547561862790975,
+      "r2": 0.8498058476494458,
+      "mape": 141.02527381980147
+    },
+    "val_metrics": {
+      "mse": 0.11323445723245211,
+      "rmse": 0.3365032796756253,
+      "mae": 0.17954528784765345,
+      "r2": 0.6576204167534823,
+      "mape": 100.05418679641542
+    },
+    "test_metrics": {
+      "mse": 0.20786086853962535,
+      "rmse": 0.4559176115699254,
+      "mae": 0.20608422001801693,
+      "r2": 0.8744461246864786,
+      "mape": 138.28450655482266
+    },
+    "training_time": 0.497999906539917,
+    "final_epoch": 11,
+    "best_epoch": 1,
+    "n_params": 11777,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 141,
+    "config": {
+      "temporal_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        512,
+        256,
+        128
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.055726449901570115,
+      "rmse": 0.23606450368822948,
+      "mae": 0.1645535051968347,
+      "r2": 0.8990972501780964,
+      "mape": 127.35591120351741
+    },
+    "val_metrics": {
+      "mse": 0.08433659932629861,
+      "rmse": 0.29040764336755776,
+      "mae": 0.17717713587275774,
+      "r2": 0.9470526130050865,
+      "mape": 111.55717858590914
+    },
+    "test_metrics": {
+      "mse": 0.09710032544322435,
+      "rmse": 0.31160925121572425,
+      "mae": 0.19231483636505456,
+      "r2": 0.9374472010114683,
+      "mape": 120.13622304693448
+    },
+    "training_time": 1.1526987552642822,
+    "final_epoch": 73,
+    "best_epoch": 63,
+    "n_params": 171009,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 142,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 32,
+      "learning_rate": 0.0001,
+      "optimizer": "Adam",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.05978914547232183,
+      "rmse": 0.24451819047326895,
+      "mae": 0.10743248463202368,
+      "r2": 0.9281069568840117,
+      "mape": 72.5195436738472
+    },
+    "val_metrics": {
+      "mse": 0.056966105457824594,
+      "rmse": 0.23867573286328167,
+      "mae": 0.1131209536076526,
+      "r2": 0.6924488724349587,
+      "mape": 84.31064865695463
+    },
+    "test_metrics": {
+      "mse": 0.05522738211047207,
+      "rmse": 0.23500506826549947,
+      "mae": 0.1154515913384357,
+      "r2": 0.9747303705770487,
+      "mape": 78.82107403343078
+    },
+    "training_time": 1.0906281471252441,
+    "final_epoch": 15,
+    "best_epoch": 5,
+    "n_params": 46337,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 143,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 128,
+      "learning_rate": 0.01,
+      "optimizer": "RMSprop",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.06853493373655258,
+      "rmse": 0.26179177553267896,
+      "mae": 0.1124743588466394,
+      "r2": 0.5206430461375412,
+      "mape": 98.43659167079646
+    },
+    "val_metrics": {
+      "mse": 0.41030921587476166,
+      "rmse": 0.6405538352666087,
+      "mae": 0.1732936015022328,
+      "r2": 0.3212711410911505,
+      "mape": 124.92268181506125
+    },
+    "test_metrics": {
+      "mse": 1.5360245889117365,
+      "rmse": 1.2393645907930952,
+      "mae": 0.20583115430768986,
+      "r2": 0.12744187946757812,
+      "mape": 100.33313279007714
+    },
+    "training_time": 0.5275371074676514,
+    "final_epoch": 36,
+    "best_epoch": 26,
+    "n_params": 46337,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 144,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        256,
+        128,
+        64,
+        32
+      ],
+      "epochs": 200,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "SGD",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.0388967433231695,
+      "rmse": 0.19722257305686258,
+      "mae": 0.10135475256476505,
+      "r2": 0.9532288808827567,
+      "mape": 66.40613048273117
+    },
+    "val_metrics": {
+      "mse": 0.03981359419423631,
+      "rmse": 0.19953344129302314,
+      "mae": 0.10400944519897808,
+      "r2": 0.7850526082405291,
+      "mape": 72.5683619581132
+    },
+    "test_metrics": {
+      "mse": 0.11007348741105923,
+      "rmse": 0.33177324697910654,
+      "mae": 0.12481747103357962,
+      "r2": 0.949635196710837,
+      "mape": 72.19776032035765
+    },
+    "training_time": 1.0615217685699463,
+    "final_epoch": 41,
+    "best_epoch": 31,
+    "n_params": 46337,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 145,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64
+      ],
+      "epochs": 200,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.03913790793883371,
+      "rmse": 0.19783303045455708,
+      "mae": 0.10184166131895102,
+      "r2": 0.9529388941640131,
+      "mape": 70.50052176385903
+    },
+    "val_metrics": {
+      "mse": 0.03251531006486932,
+      "rmse": 0.18032002125351837,
+      "mae": 0.09372688917102268,
+      "r2": 0.8244549071204951,
+      "mape": 77.38680417485891
+    },
+    "test_metrics": {
+      "mse": 0.09797773753657944,
+      "rmse": 0.31301395741496807,
+      "mae": 0.12950477060567056,
+      "r2": 0.9551696816934749,
+      "mape": 78.78773439806989
+    },
+    "training_time": 1.7204759120941162,
+    "final_epoch": 18,
+    "best_epoch": 8,
+    "n_params": 9729,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 146,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.8,
+      "test_ratio": 0.2,
+      "hidden_layers": [
+        128,
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.003,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.2798083256744973,
+      "rmse": 0.5289691159930769,
+      "mae": 0.15541948086370527,
+      "r2": 0.6635464202905937,
+      "mape": 103.38832423713052
+    },
+    "val_metrics": {
+      "mse": 0.04371243524740806,
+      "rmse": 0.20907519041581205,
+      "mae": 0.1264209659222984,
+      "r2": 0.7640033728669154,
+      "mape": 113.4655027164538
+    },
+    "test_metrics": {
+      "mse": 1.210366047853751,
+      "rmse": 1.1001663728062911,
+      "mae": 0.21794643908479788,
+      "r2": 0.4461895471669127,
+      "mape": 106.05480210378934
+    },
+    "training_time": 0.33379507064819336,
+    "final_epoch": 15,
+    "best_epoch": 5,
+    "n_params": 11777,
+    "n_train": 824,
+    "n_val": 206,
+    "n_test": 258
+  },
+  {
+    "experiment_id": 147,
+    "config": {
+      "temporal_years": [
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.5,
+      "test_ratio": 0.5,
+      "hidden_layers": [
+        256,
+        128,
+        64
+      ],
+      "epochs": 300,
+      "batch_size": 128,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.030609488352533333,
+      "rmse": 0.17495567539389323,
+      "mae": 0.0896953619678056,
+      "r2": 0.7859066858901312,
+      "mape": 74.41473301707681
+    },
+    "val_metrics": {
+      "mse": 0.14722738612308137,
+      "rmse": 0.38370221021396445,
+      "mae": 0.1236194544894527,
+      "r2": 0.756458124952396,
+      "mape": 91.80348399851293
+    },
+    "test_metrics": {
+      "mse": 0.6439981061691306,
+      "rmse": 0.802494925946034,
+      "mae": 0.15350414855559594,
+      "r2": 0.6341687618793288,
+      "mape": 72.45473334270227
+    },
+    "training_time": 0.23723196983337402,
+    "final_epoch": 19,
+    "best_epoch": 9,
+    "n_params": 44033,
+    "n_train": 515,
+    "n_val": 129,
+    "n_test": 644
+  },
+  {
+    "experiment_id": 148,
+    "config": {
+      "temporal_years": [
+        "2021"
+      ],
+      "train_ratio": 0.7,
+      "test_ratio": 0.3,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 300,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "SGD",
+      "activation": "Tanh"
+    },
+    "train_metrics": {
+      "mse": 0.24608324505479873,
+      "rmse": 0.49606778272207797,
+      "mae": 0.1483418084431872,
+      "r2": 0.5544220714762066,
+      "mape": 113.11388471948848
+    },
+    "val_metrics": {
+      "mse": 0.7550968179861512,
+      "rmse": 0.8689630705537211,
+      "mae": 0.18691671501972945,
+      "r2": 0.5259424287923178,
+      "mape": 77.13302359257327
+    },
+    "test_metrics": {
+      "mse": 0.9327702520168476,
+      "rmse": 0.9658003168444539,
+      "mae": 0.1829065322934848,
+      "r2": 0.39910201319553407,
+      "mape": 95.32398915862113
+    },
+    "training_time": 4.869165658950806,
+    "final_epoch": 300,
+    "best_epoch": 300,
+    "n_params": 2753,
+    "n_train": 720,
+    "n_val": 181,
+    "n_test": 387
+  },
+  {
+    "experiment_id": 149,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        256,
+        128
+      ],
+      "epochs": 200,
+      "batch_size": 32,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ReLU"
+    },
+    "train_metrics": {
+      "mse": 0.03229435639171071,
+      "rmse": 0.17970630593195863,
+      "mae": 0.09087557456517414,
+      "r2": 0.9478112332323565,
+      "mape": 69.52590877320856
+    },
+    "val_metrics": {
+      "mse": 0.05084998930281437,
+      "rmse": 0.22549942195671893,
+      "mae": 0.10255350663676145,
+      "r2": 0.846248230696708,
+      "mape": 54.152812718810885
+    },
+    "test_metrics": {
+      "mse": 0.05311212383168224,
+      "rmse": 0.23046067740871162,
+      "mae": 0.1058025408440126,
+      "r2": 0.9679187669134168,
+      "mape": 71.08635336170049
+    },
+    "training_time": 0.8001899719238281,
+    "final_epoch": 22,
+    "best_epoch": 12,
+    "n_params": 36097,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  },
+  {
+    "experiment_id": 150,
+    "config": {
+      "temporal_years": [
+        "2019",
+        "2020",
+        "2021"
+      ],
+      "train_ratio": 0.6,
+      "test_ratio": 0.4,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.0001,
+      "optimizer": "RMSprop",
+      "activation": "ELU"
+    },
+    "train_metrics": {
+      "mse": 0.07313669458999164,
+      "rmse": 0.27043796809987986,
+      "mae": 0.11186141624795994,
+      "r2": 0.8818086401903594,
+      "mape": 88.03629123416397
+    },
+    "val_metrics": {
+      "mse": 0.047919690219665995,
+      "rmse": 0.21890566511551499,
+      "mae": 0.10241101799441951,
+      "r2": 0.8551083833692856,
+      "mape": 60.17345870248848
+    },
+    "test_metrics": {
+      "mse": 0.13124027817919734,
+      "rmse": 0.36227100101884685,
+      "mae": 0.12336248758941663,
+      "r2": 0.9207271400413609,
+      "mape": 78.48808162346565
+    },
+    "training_time": 1.7394518852233887,
+    "final_epoch": 87,
+    "best_epoch": 77,
+    "n_params": 2881,
+    "n_train": 617,
+    "n_val": 155,
+    "n_test": 516
+  }
+]

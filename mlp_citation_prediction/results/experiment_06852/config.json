@@ -1,0 +1,19 @@
+{
+  "split_ratio": "90%/10%",
+  "train_ratio": 0.9,
+  "test_ratio": 0.1,
+  "max_epochs": 50,
+  "batch_size": 128,
+  "learning_rate": 0.01,
+  "optimizer": "rmsprop",
+  "activation": "sigmoid",
+  "hidden_dims": [
+    128,
+    64,
+    32
+  ],
+  "dropout": 0.2,
+  "batch_norm": true,
+  "early_stopping_patience": 10,
+  "val_split": 0.2
+}

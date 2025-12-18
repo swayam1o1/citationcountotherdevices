@@ -1,0 +1,17 @@
+{
+  "temporal_years": [
+    "2020",
+    "2021"
+  ],
+  "train_ratio": 0.7,
+  "test_ratio": 0.3,
+  "hidden_layers": [
+    64,
+    32
+  ],
+  "epochs": 300,
+  "batch_size": 128,
+  "learning_rate": 0.0005,
+  "optimizer": "SGD",
+  "activation": "ELU"
+}
