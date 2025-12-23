@@ -83,8 +83,8 @@ class MLPTrainer:
             
             # Forward pass
             self.optimizer.zero_grad()
-            outputs = self.model(X_batch)
-            loss = self.criterion(outputs.squeeze(), y_batch)
+            outputs = self.model(X_batch).view(-1)  # shape: (batch_size,)
+            loss = self.criterion(outputs, y_batch)
             
             # Backward pass
             loss.backward()
@@ -118,8 +118,8 @@ class MLPTrainer:
                 X_batch = X_batch.to(self.device)
                 y_batch = y_batch.to(self.device)
                 
-                outputs = self.model(X_batch)
-                loss = self.criterion(outputs.squeeze(), y_batch)
+                outputs = self.model(X_batch).view(-1)  # shape: (batch_size,)
+                loss = self.criterion(outputs, y_batch)
                 
                 total_loss += loss.item()
                 num_batches += 1
@@ -216,7 +216,7 @@ class MLPTrainer:
         with torch.no_grad():
             predictions = self.model(X_tensor)
         
-        return predictions.cpu().numpy().squeeze()
+        return predictions.cpu().numpy().reshape(-1)
 
 
 def create_data_loaders(
@@ -239,11 +239,11 @@ def create_data_loaders(
     Returns:
         Tuple of (train_loader, val_loader)
     """
-    # Convert to tensors
+    # Convert to tensors and ensure y is 1D (will be matched with squeezed output)
     X_train_tensor = torch.FloatTensor(X_train)
-    y_train_tensor = torch.FloatTensor(y_train)
+    y_train_tensor = torch.FloatTensor(y_train).reshape(-1)  # Ensure 1D
     X_val_tensor = torch.FloatTensor(X_val)
-    y_val_tensor = torch.FloatTensor(y_val)
+    y_val_tensor = torch.FloatTensor(y_val).reshape(-1)  # Ensure 1D
     
     # Create datasets
     train_dataset = TensorDataset(X_train_tensor, y_train_tensor)

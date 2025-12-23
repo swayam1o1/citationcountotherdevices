@@ -1,0 +1,16 @@
+{
+  "train_split": 0.6,
+  "epochs": 50,
+  "batch_size": 8,
+  "learning_rate": 0.003,
+  "optimizer": "rmsprop",
+  "activation": "elu",
+  "hidden_layers": [
+    128,
+    64,
+    32
+  ],
+  "dropout": 0.2,
+  "batch_norm": true,
+  "early_stopping_patience": 10
+}

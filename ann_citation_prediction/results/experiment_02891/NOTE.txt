@@ -1,0 +1,3 @@
+This experiment folder was reconstructed from CSV results.
+The predictions.csv file contains placeholder data.
+The actual metrics are available in the main results CSV file.

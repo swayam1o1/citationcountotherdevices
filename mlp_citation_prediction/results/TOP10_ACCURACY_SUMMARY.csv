@@ -1,0 +1,11 @@
+experiment_id,rank,accuracy_percent,exact_matches,total_predictions,within_1_accuracy,within_2_accuracy,mae,rmse,split_ratio,train_size,test_size,max_epochs,batch_size,learning_rate,optimizer,activation,dropout,batch_norm,hidden_dims,predictions_file,config_file
+07758,1,75.19,97,129,86.05,92.25,1.3023,7.4916,90%/10%,1159,129,300,32,0.0001,adam,relu,0.2,True,"[128, 64, 32]",experiment_07758/predictions_integers.csv,experiment_07758/config.json
+06825,2,75.19,97,129,89.92,92.25,1.1473,5.7493,90%/10%,1159,129,50,128,0.001,sgd,elu,0.2,True,"[128, 64, 32]",experiment_06825/predictions_integers.csv,experiment_06825/config.json
+07848,3,75.19,97,129,88.37,91.47,0.6434,1.7410,90%/10%,1159,129,300,64,0.0005,adam,relu,0.2,True,"[128, 64, 32]",experiment_07848/predictions_integers.csv,experiment_07848/config.json
+06917,4,74.42,96,129,88.37,91.47,2.0388,16.2926,90%/10%,1159,129,100,8,0.003,sgd,sigmoid,0.2,True,"[128, 64, 32]",experiment_06917/predictions_integers.csv,experiment_06917/config.json
+07088,5,74.42,96,129,86.05,89.15,1.3488,7.5801,90%/10%,1159,129,100,64,0.0001,rmsprop,relu,0.2,True,"[128, 64, 32]",experiment_07088/predictions_integers.csv,experiment_07088/config.json
+07683,6,74.42,96,129,88.37,92.25,0.7674,2.6074,90%/10%,1159,129,300,16,0.0001,adam,relu,0.2,True,"[128, 64, 32]",experiment_07683/predictions_integers.csv,experiment_07683/config.json
+07485,7,74.42,96,129,88.37,89.92,0.9070,3.3584,90%/10%,1159,129,200,64,0.0005,sgd,elu,0.2,True,"[128, 64, 32]",experiment_07485/predictions_integers.csv,experiment_07485/config.json
+07833,8,74.42,96,129,85.27,90.70,1.4186,8.2720,90%/10%,1159,129,300,64,0.0001,adam,relu,0.2,True,"[128, 64, 32]",experiment_07833/predictions_integers.csv,experiment_07833/config.json
+06785,9,74.42,96,129,91.47,93.02,1.4186,9.5816,90%/10%,1159,129,50,128,0.0001,adam,elu,0.2,True,"[128, 64, 32]",experiment_06785/predictions_integers.csv,experiment_06785/config.json
+06709,10,74.42,96,129,84.50,89.92,1.7054,10.8792,90%/10%,1159,129,50,64,0.0001,adam,leakyrelu,0.2,True,"[128, 64, 32]",experiment_06709/predictions_integers.csv,experiment_06709/config.json

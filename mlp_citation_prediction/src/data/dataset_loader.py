@@ -19,23 +19,26 @@ class CitationDatasetLoader:
         tfidf_path: str,
         jaccard_path: str,
         target_year: int = 2022,
-        feature_years: List[int] = None
+        feature_years: List[int] = None,
+        use_overall_similarity: bool = False
     ):
         """
         Initialize the dataset loader.
         
         Args:
             excel_path: Path to 1992.xlsx file
-            tfidf_path: Path to TF-IDF similarity CSV
-            jaccard_path: Path to Jaccard similarity CSV
+            tfidf_path: Path to TF-IDF similarity CSV (per-topic or overall)
+            jaccard_path: Path to Jaccard similarity CSV (per-topic or overall)
             target_year: Year to predict (default: 2022)
             feature_years: Years to use as features (default: [2019, 2020, 2021])
+            use_overall_similarity: If True, expects single similarity score per paper
         """
         self.excel_path = Path(excel_path)
         self.tfidf_path = Path(tfidf_path)
         self.jaccard_path = Path(jaccard_path)
         self.target_year = target_year
         self.feature_years = feature_years or [2019, 2020, 2021]
+        self.use_overall_similarity = use_overall_similarity
         
         self.citation_df = None
         self.tfidf_df = None
@@ -59,6 +62,7 @@ class CitationDatasetLoader:
     def engineer_features(self) -> pd.DataFrame:
         """
         Engineer features from citation history and similarity metrics.
+        Uses RAW similarity scores per topic (no aggregation).
         
         Returns:
             DataFrame with engineered features and target variable
@@ -72,7 +76,7 @@ class CitationDatasetLoader:
         # Convert Article Id to string for consistent merging
         self.citation_df['Article Id'] = self.citation_df['Article Id'].astype(str)
         
-        # Create base feature dataframe with historical citations
+        # Create base feature dataframe with historical citations (ONLY 2021)
         feature_columns = ['Article Id'] + self.feature_years + [self.target_year]
         available_years = [year for year in feature_columns if year in self.citation_df.columns or year == 'Article Id']
         
@@ -86,60 +90,44 @@ class CitationDatasetLoader:
         if self.target_year in self.feature_df.columns:
             self.feature_df[self.target_year] = self.feature_df[self.target_year].fillna(0)
         
-        # Aggregate similarity features by paper
-        logger.info("Aggregating TF-IDF features...")
-        tfidf_agg = self.tfidf_df.groupby('article_id')['similarity_score'].agg([
-            'mean', 'max', 'min', 'std', 'median'
-        ]).reset_index()
-        tfidf_agg.columns = ['Article Id', 'tfidf_mean', 'tfidf_max', 'tfidf_min', 
-                             'tfidf_std', 'tfidf_median']
-        
-        logger.info("Aggregating Jaccard features...")
-        jaccard_agg = self.jaccard_df.groupby('article_id')['similarity_score'].agg([
-            'mean', 'max', 'min', 'std', 'median'
-        ]).reset_index()
-        jaccard_agg.columns = ['Article Id', 'jaccard_mean', 'jaccard_max', 'jaccard_min',
-                               'jaccard_std', 'jaccard_median']
-        
-        # Merge similarity features
-        self.feature_df = self.feature_df.merge(tfidf_agg, on='Article Id', how='left')
-        self.feature_df = self.feature_df.merge(jaccard_agg, on='Article Id', how='left')
+        if self.use_overall_similarity:
+            # Use overall similarity (one score per paper)
+            logger.info("Using overall similarity scores...")
+            tfidf_overall = self.tfidf_df[['article_id', 'similarity_score']].copy()
+            tfidf_overall.columns = ['Article Id', 'tfidf_similarity']
+            
+            jaccard_overall = self.jaccard_df[['article_id', 'similarity_score']].copy()
+            jaccard_overall.columns = ['Article Id', 'jaccard_similarity']
+            
+            # Merge overall similarity features
+            self.feature_df = self.feature_df.merge(tfidf_overall, on='Article Id', how='left')
+            self.feature_df = self.feature_df.merge(jaccard_overall, on='Article Id', how='left')
+        else:
+            # Pivot TF-IDF to get raw similarity per topic (NO AGGREGATION)
+            logger.info("Pivoting TF-IDF similarities (raw per topic)...")
+            tfidf_pivot = self.tfidf_df.pivot(
+                index='article_id',
+                columns='topic',
+                values='similarity_score'
+            ).reset_index()
+            tfidf_pivot.columns = ['Article Id'] + [f'tfidf_{col}' for col in tfidf_pivot.columns[1:]]
+            
+            # Pivot Jaccard to get raw similarity per topic (NO AGGREGATION)
+            logger.info("Pivoting Jaccard similarities (raw per topic)...")
+            jaccard_pivot = self.jaccard_df.pivot(
+                index='article_id',
+                columns='topic',
+                values='similarity_score'
+            ).reset_index()
+            jaccard_pivot.columns = ['Article Id'] + [f'jaccard_{col}' for col in jaccard_pivot.columns[1:]]
+            
+            # Merge raw similarity features
+            self.feature_df = self.feature_df.merge(tfidf_pivot, on='Article Id', how='left')
+            self.feature_df = self.feature_df.merge(jaccard_pivot, on='Article Id', how='left')
         
         # Fill missing similarity values with 0
-        similarity_cols = [col for col in self.feature_df.columns if isinstance(col, str) and ('tfidf' in col or 'jaccard' in col)]
+        similarity_cols = [col for col in self.feature_df.columns if isinstance(col, str) and ('tfidf_' in col or 'jaccard_' in col)]
         self.feature_df[similarity_cols] = self.feature_df[similarity_cols].fillna(0)
-        
-        # Create temporal features
-        logger.info("Creating temporal features...")
-        
-        # Citation growth rates
-        if 2020 in self.feature_years and 2021 in self.feature_years:
-            self.feature_df['citation_growth_2020_2021'] = (
-                self.feature_df[2021] - self.feature_df[2020]
-            )
-        
-        if 2019 in self.feature_years and 2020 in self.feature_years:
-            self.feature_df['citation_growth_2019_2020'] = (
-                self.feature_df[2020] - self.feature_df[2019]
-            )
-        
-        # Cumulative citations
-        if all(year in self.feature_df.columns for year in self.feature_years):
-            self.feature_df['cumulative_citations'] = self.feature_df[self.feature_years].sum(axis=1)
-            self.feature_df['avg_citations'] = self.feature_df[self.feature_years].mean(axis=1)
-        
-        # Citation trend (slope)
-        if len(self.feature_years) >= 2:
-            citation_matrix = self.feature_df[self.feature_years].values
-            x = np.arange(len(self.feature_years))
-            slopes = []
-            for citations in citation_matrix:
-                if len(citations) > 1:
-                    slope = np.polyfit(x, citations, 1)[0]
-                else:
-                    slope = 0
-                slopes.append(slope)
-            self.feature_df['citation_trend'] = slopes
         
         # Convert all column names to strings (required by scikit-learn)
         self.feature_df.columns = self.feature_df.columns.astype(str)
